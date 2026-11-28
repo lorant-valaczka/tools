@@ -56,7 +56,6 @@ Before every push: no test runs, workspaces or private material in the folder.
    claude plugin validate .
    ```
 6. Commit, then create a GitHub release with the tag `<tool>-v<version>` and attach `dist/<tool>.skill` and `dist/<tool>.zip`.
-7. Replace your own uploaded copies of the skill (the Claude app, under Settings, Skills) with the new `.skill` file. An older upload with the same name can load instead of the installed plugin.
 
 Download links on the website follow one pattern, built from `tool.json`:
 

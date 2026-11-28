@@ -46,12 +46,18 @@ Write each item into the log. Keep them short, concrete and testable: a sentence
 5. **Voice:**
    - tone attributes, linked to the attributes above;
    - 3–5 example sentences in different situations: a headline, a product or service description, an apology or error message, a social post;
-   - do / don't pairs.
+   - do / don't pairs;
+   - before / after pairs with a note on why the second fits;
+   - the register: what never changes, and how the tone moves with the situation.
    Short declarative sentences are a safe default for clarity; the brand may want warmth, humour or more rhythm.
 6. **Messaging basics:** a one-line description, a boilerplate of about 50 words, an optional tagline. Plus the identity texts collected at intake.
 7. **Architecture**, if there is more than one brand or product: monolithic (one brand, descriptors), endorsed (sub-brands with a visible parent), or house of brands (independent). Name the shared DNA.
 8. **Visual principles**, as directions rather than values: colour strategy, type approach, mark approach (wordmark, symbol, combination), layout character. These steer Develop.
    Write a category code to avoid with its way out: "avoid wheat ears, **unless** the form shows the baker's work rather than the crop". A flat ban also shuts out the good idea that uses the code differently.
+
+   **Register scale:** when the brand is quiet and when it is expressive. The same scale later steers voice, colour proportion, layout and motion.
+
+   **A check question per principle** that can fail, for example: with the logo covered, is it still recognisable?
 
    **Measuring the user's own idea against the Define:** say in one sentence what it shows and in one what it means; check which attribute it carries, and whether a competitor's version would say the same. The result is one of three: it fits; it fits when reframed (write the reframing down: the cuts on a loaf's crust are the baker's hand, not a picture of grain); or it conflicts, and becomes a decision point.
 

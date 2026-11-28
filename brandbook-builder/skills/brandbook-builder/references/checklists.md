@@ -42,6 +42,9 @@ The user answers point by point ("1B, 2A, 3 keep as is"). Apply the answers, log
 - [ ] Licences listed: fonts per surface, images, icons.
 - [ ] Decision log up to date; parked list reviewed; every workstream closed or explicitly handed over; no open cross-stream proposals.
 - [ ] Open questions handed to the owner, each with a suggested next step.
+- [ ] Open questions page removed; every item decided or moved to the log for the next version.
+- [ ] The Mini Brandbook opens on its own link, has no trade terms, and agrees with the book (values, files, texts).
+- [ ] Contact block filled in; partner use decided; retired elements listed.
 - [ ] Readers at level 1 or 2: who-gets-which-file table, ready-to-forward supplier messages and glossary included; every term in the book is either plain or in the glossary.
 
 ## Pitfalls that became rules

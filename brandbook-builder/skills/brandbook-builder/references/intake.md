@@ -78,6 +78,7 @@ These are the decisions that, when made late, forced rework in past projects. If
 | Brandbook format and structure | Decided at the end, it causes a large reshuffle | HTML, chapter structure from `brandbook.md` |
 | Where values live | One source from day one | `tokens/tokens.json` plus `tokens/tokens.css` (folder structure in `decision-log.md`) |
 | Imagery, photography and icons in the first version, and where they sit in the book | Scope | Included if a top-three surface needs them |
+| Use next to other brands (partners, sponsors, co-branding) | Otherwise partners improvise | Asked; if it happens: a lockup formula or a clear "not allowed" |
 | Scope level | Sets the depth of every phase | Essential for a person or sole trader; complete otherwise |
 
 **Scope levels.** *Essential*: minimum brandbook, one round of 2 directions, three applications. *Complete*: full chapter set, 3 directions, every agreed surface, brand architecture and token pipeline where relevant.

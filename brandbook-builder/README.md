@@ -31,7 +31,7 @@ It starts by asking what you already have. Then it builds the brand from scratch
 **Eight phases with gates.** Nothing moves on until you approve the step before it: intake → discover → define → directions → build out → applications → audit → brandbook and handoff.
 
 **What you get at the end:**
-- the brandbook (HTML by default, with a PDF export; Figma or other tools if you prefer);
+- the brandbook (HTML by default, with a PDF export; Figma or other tools if you prefer), with a "Mini Brandbook" page for people who won't read all of it;
 - design tokens (JSON and CSS), the single source of every colour, size and font value;
 - logo files in every version, with honest colour modes (RGB for screens, CMYK only from a real colour-managed export);
 - templates for the surfaces you agreed on;
@@ -78,7 +78,7 @@ The first reply is usually a short heads-up about the length of the process and 
 
 ```
 skills/brandbook-builder/
-├─ SKILL.md                         the process: paths, phases, gates, working rules
+├─ SKILL.md                         the process: paths, phases, gates, ground rules
 ├─ LICENSE.txt                      licence notice (full terms in LICENSE at the root)
 ├─ assets/
 │  └─ archetypes.json               data for the archetype lens, in English and Hungarian

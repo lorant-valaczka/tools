@@ -6,9 +6,11 @@
 - Intake: public profiles, technical access, who knows the facts, and an early check that pages can be rendered.
 - A measuring recipe for benchmarks; "avoid, unless" principles; how to measure the user's own idea or sketch against the Define.
 - Develop and Build out: the user's own direction on the test set, element-by-element review, a tuning page for the mark.
-- Restarting a running project; hub with subagents; a versioned repository next to a private work folder.
+- Restarting a running project; hub with subagents; the log kept apart from the deliverables.
 - The log starts as a draft in the first exchange and is kept in the conversation's language.
-- Shorter openings when the scope is already given; a decision list counts as one question.
+- Shorter openings when the scope is already given.
+- One layout for every book: a sidebar, a fixed colour scale and fixed type specimens, a "Mini Brandbook" page for people who won't read the book, and an Open questions page until release.
+- From published brand books: when a rule applies, downloads next to the rule, a contact block, partner use decided early, a register scale, retired elements.
 - The archetype lens, an optional check in Discover and Define.
 - A leaner book: the story of the decisions stays in the log, open items carry one "not final" label, and the Record chapter becomes a short list of versions.
 - Corrections change only what was named; physical surfaces get a concept before a mockup; templates and icon sets have their own tests; consent and metadata rules for photos; the audit sorts its findings before asking.

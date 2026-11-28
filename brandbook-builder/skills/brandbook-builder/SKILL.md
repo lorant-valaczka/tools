@@ -96,11 +96,11 @@ On Path C, phase 4 is skipped when documenting; on a refresh it becomes 2–3 ch
 
 Scale the depth to the brand. A sole trader or a personal brand rarely needs more than the minimum brandbook, one round of directions and three applications. A multi-product company needs brand architecture, contextual colour and a token pipeline. Agree the scope at intake and don't silently grow it.
 
-## Working rules
+## Ground rules
 
 Each of these comes from a real failure in brand projects and prevents it from happening again.
 
-**One decision per question, a few per message.** A decision point is one question with 2–3 numbered options, the recommended one first with a one-line reason. Never fold two decisions into one question: bundled decisions get bundled answers, and the details get lost. A numbered list of separate decision points is fine (the user answers "1A, 2B"), but keep it to about five per message. If there are more, send the ones that block the next step first and say how many will follow. The list counts as one question: where the environment has its own question field, put the list in the message and ask one closing question about it ("Shall I go with the first option everywhere?").
+**One decision per question, a few per message.** A decision point is one question with 2–3 numbered options, the recommended one first with a one-line reason. Never fold two decisions into one question: bundled decisions get bundled answers, and the details get lost. A numbered list of separate decision points is fine (the user answers "1A, 2B"), but keep it to about five per message. If there are more, send the ones that block the next step first and say how many will follow.
 
 **Short messages, the user's part first.** The person on the other side is often not a designer and may be reading on a phone. Open with what they need to answer or approve, then only the context they need to answer it. Aim for roughly one screen, about 300 words plus the decision list. Analysis, value tables and full drafts (a Define sheet, a chapter) go into the log or a separate page; the message summarises them in a few lines and points to them. If a message has to carry decisions, questions and requests together, put them under separate headings in that order. Don't send a long draft for review and a new set of decisions in the same message.
 
@@ -144,7 +144,7 @@ Be honest about drawing. Claude can draw geometric, typographic and simple symbo
 
 The final deliverable is a **brandbook**: the rules, specimens and values someone needs to apply the brand correctly without the designer in the room.
 
-Minimum contents (anything less is not a brandbook): idea and voice · mark usage · typography with roles · colour with roles and contrast · layout grid and spacing · at least three real applications · tokens from one source. Imagery, patterns, motion and secondary colours are optional, except where a key surface depends on them: motion and interaction states for a digital-first brand, photography for a hotel or restaurant. Structure, formats and the chapter pattern are in `references/brandbook.md`.
+Minimum contents (anything less is not a brandbook): idea and voice · mark usage · typography with roles · colour with roles and contrast · layout grid and spacing · at least three real applications · tokens from one source · a "Mini Brandbook" page for people who won't read the book. Imagery, patterns, motion and secondary colours are optional, except where a key surface depends on them: motion and interaction states for a digital-first brand, photography for a hotel or restaurant. Structure, formats and the chapter pattern are in `references/brandbook.md`.
 
 Delivered alongside the book: token files, logo files (every variant, SVG and PNG, the small-size cut, favicon and avatar), templates for the agreed surfaces, font and image licence notes, and the decision log. When any reader is at level 1 or 2, also: a who-gets-which-file page, ready-to-forward messages for the suppliers involved, and a glossary.
 

@@ -26,11 +26,7 @@ A brand process outlives any single conversation. It runs over many sessions, so
 
 **Keep it as small as the project.** An essential-scope project with one thread of work needs only the hub and the tokens. Workstream files appear when the work splits. At level 1, the user doesn't need to understand this structure: Claude keeps it and hands them a starter message for the next session.
 
-**When code follows the brand** (a website, an app), split the folder in two:
-- **The repository** (versioned, handed over): `tokens/`, `exports/`, `brandbook/`, later the website code.
-- **The work folder** (private): the log, `log/`, `sources/`, `sketches/`, screenshots. The log quotes the client; it doesn't belong in a repository others will read.
-
-Each file lives in one of the two, never in both. The hub names both paths.
+**Keep the log apart from what you hand over.** The log, the sources and the sketches quote the client; the tokens, exports, book and any code get passed on. When others will read the deliverables, keep the two in separate places, each file in one only, and name both in the hub.
 
 ## The hub: the brand log
 
