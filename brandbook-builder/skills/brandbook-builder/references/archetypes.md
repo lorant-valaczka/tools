@@ -40,7 +40,7 @@ At level 1, call them characters and explain "archetype" once, when the block co
 
 It starts with "Archetype lens (v…)" or "Archetípus-lencse (v…)"; accept any version. It is the respondent's own view, and its header says it is not a decision.
 
-- **Log it** verbatim in the Discover part of the brand log, marked as input: who filled it in (name and role), when, and for which brand.
+- **Log it** verbatim under "Discover inputs" in the brand log, marked as input: who filled it in (name and role), when, and for which brand.
 - **Summarise it in one sentence** ("the client sees the brand as Everyman with Caregiver") and move on. Don't argue with it yet.
 - **Read the test result line and the scores,** not only the result. A close, tied, flat or weak result means the respondent hasn't separated the archetypes yet. "Test: skipped" means they picked on the map.
 - **A steer-clear line marked "Strong in the test" ("A tesztben erős")** is a question: either a slide that has already started, or a real trait.

@@ -68,7 +68,7 @@ Just describe what you need; the skill starts on its own. For example:
 - "We have a logo and a brand colour but nothing else. We need guidelines before our website relaunch."
 - "Our association has an old style guide nobody follows. We need a proper brandbook for new volunteers, not a redesign."
 
-The first reply is a heads-up about the length of the process and two questions: what you already have, and where the brand needs to work first.
+The first reply is usually a short heads-up about the length of the process and two questions: what you already have, and where the brand needs to work first. If your first message already covers that, Claude goes straight to what it understood, what is missing and the plan.
 
 **To continue in a new session,** paste the starter message you got at the end of the previous session. It names the files to read, for example:
 

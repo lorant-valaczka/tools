@@ -21,7 +21,7 @@ The first diamond. Discover widens the view, Define narrows it to a few written 
   4. **Logo:** sample its colours from the original file, not from a screenshot; note the type of mark and its height against the header.
   5. **Voice:** one headline, quoted, and one sentence on its tone.
   6. **Table:** one row per brand, one column per measure. Write the observations from the columns.
-  
+
   Without a browser, work from the user's screenshots and mark the values as sampled from an image.
 - **Past work and reputation** (personal brands): what the person is known for, existing assets, the work that should lead.
 - Use web research tools if they are available; otherwise ask the user for links or screenshots of the benchmarks.

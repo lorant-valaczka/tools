@@ -51,8 +51,11 @@ Tools: …
 Constraints: fixed elements, deadline, licence budget, languages …
 Defaults used without asking: … (listed so they can be challenged)
 
-## Inventory (Path B and C)
+## Inventory (every path; on Path A it may be short)
 | Item | Source | Keep / Evolve / Replace / Reference | Notes (quality, licence, consistency) |
+
+## Discover inputs (only when something came in)
+Date · from whom (name, role) · for which brand · what, verbatim
 
 ## Schedule (only when there is a hard deadline)
 | Date | Milestone or freeze date | Foundations it needs closed | Status |
@@ -132,7 +135,7 @@ Parallel threads are fine once their foundations are closed. Starting one earlie
 | Applications | the chapters each surface uses |
 
 **Rules:**
-1. **One writer per file.** A session writes only its own workstream file. It writes to the hub only at the start and end of the session (session log, its own workstream row, cross-stream proposals), and always reads the hub again right before writing, adds rows, and never rewrites another stream's rows.
+1. **One writer per file.** A session writes only its own workstream file. It writes to the hub only at the start and end of the session (session log, its own workstream row, cross-stream proposals), and always reads the hub again right before writing, adds rows, and never rewrites another stream's rows. The exception is one conversation with subagents (below): there the hub conversation is the one writer of every file.
 2. **Token ownership.** Each stream owns its token groups (typography owns `type.*` and the text tiers, iconography owns `icon.*`) and never edits another group. Shared tokens (colour base, spacing, base type) change only through an approved cross-stream decision.
 3. **Cross-stream effects go through the hub.** If a decision in one stream changes something another stream owns, don't change it locally. Example: iconography wants a 1.75 px stroke that only works with a heavier type weight. It goes into the hub as a proposal, naming the affected streams. Once the user approves it, each affected stream applies it in its next session and marks it applied.
 4. **Foundations are frozen while streams run.** Reopening a foundation (say, the colour base) is a cross-stream decision; dependent streams re-read it before continuing.
@@ -143,7 +146,7 @@ Parallel threads are fine once their foundations are closed. Starting one earlie
 **One conversation, with subagents.** If the user wants to talk in one place and the environment has subagents, the hub conversation can run the streams itself:
 - The hub delegates one task at a time per stream, with a written brief: the goal, the closed foundations, the files to read, the files it may write, what done looks like.
 - The subagent writes only its output (sketches, specimens, measurements) and reports back. It makes no decision and doesn't write the logs.
-- The hub checks the output, brings the decisions to the user, and is the only writer of the hub and of every stream file. This replaces rule 1's one session per stream; the other rules stand.
+- The hub checks the output, brings the decisions to the user, and writes every log itself, the hub and the stream files. Subagents are not sessions, so "one session per stream" doesn't apply to them; the other rules stand.
 
 ## Restarting a running project
 
@@ -157,7 +160,7 @@ When a running project goes back to Discover or Define (a brand splits in two, t
 
 ### When to start a new session
 - At the end of a phase or a chapter.
-- Before starting a parallel workstream: one session per stream.
+- Before starting a parallel workstream: one session per stream, unless the hub runs the streams through subagents (above).
 - When the conversation gets long: earlier details start slipping, the tool warns about context, or replies slow down. Hand off while everything is still in view; don't wait for the context to run out.
 
 ### Closing a session

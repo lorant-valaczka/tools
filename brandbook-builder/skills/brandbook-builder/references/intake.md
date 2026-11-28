@@ -48,7 +48,7 @@ The user's explicit wish overrides the rule ("I have a logo but I want to start 
 
 ## 3. The brief: ask once, then use defaults
 
-After the inventory, send one message with the questions that are still open, usually 4–6. Ask only what you can't infer from the materials. Include the half sentence that states the language level you'll use (wording in `communication-levels.md`), and phrase the questions at that level: at level 1, "how should people feel when they walk in?" rather than "brand attributes". Once the brief is set, don't re-ask these questions during the build; it erodes trust and slows the work.
+After the inventory, send one message with the questions that are still open, usually four to six of the seven below. Ask only what you can't infer from the materials. Include the half sentence that states the language level you'll use (wording in `communication-levels.md`), and phrase the questions at that level: at level 1, "how should people feel when they walk in?" rather than "brand attributes". Once the brief is set, don't re-ask these questions during the build; it erodes trust and slows the work.
 
 ### Ask if unknown
 
@@ -59,7 +59,7 @@ After the inventory, send one message with the questions that are still open, us
    **Check rendering now, not at the first mark:** can this environment open a page, capture it at a given size and export a PDF? The small-size check, the contrast checks and the book need it. If it can't, ask before installing anything, or agree on the fallback: the user opens the page, sends screenshots and prints the PDF from the browser.
 5. **The brandbook:** who will use it (the user alone, a marketing team, designers, external agencies, suppliers such as a printer), in which format and language. This also sets the reader levels: a book read by the owner and the printer needs plain rules and technical values side by side.
 6. **Feel** (optional but valuable): three words the brand should feel like; one to three brands they admire or dislike, and why.
-7. **Who knows the facts:** is the brand's owner the person in this conversation? If not: can the owner be asked directly, who passes questions on, and is the project a surprise? If it has to stay a surprise, keep the owner's questions in one list, mark the items only the owner can set up (domain, booking, Google Business Profile, accounts), and name in the plan the gate by which the owner must be told: the first one that depends on a fact only the owner has.
+7. **Who knows the facts, and who approves:** is the brand's owner the person in this conversation? If not: who approves which gate (the default is in SKILL.md, "Who approves"), can the owner be asked directly, who passes questions on, and is the project a surprise? If it has to stay a surprise, keep the owner's questions in one list, mark the items only the owner can set up (domain, booking, Google Business Profile, accounts), and name in the plan the gate by which the owner must be told: the first one that depends on a fact only the owner has.
 
 ### Decide early: ask if relevant, otherwise default and mark it
 
