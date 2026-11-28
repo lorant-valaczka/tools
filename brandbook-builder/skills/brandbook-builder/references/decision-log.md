@@ -17,16 +17,18 @@ A brand process outlives any single conversation. It runs over many sessions, so
 <brand>/
 ├─ <brand>-brand-log.md    the hub: brief, foundations, workstreams, cross-stream decisions, session log
 ├─ log/                    one file per workstream, plus archive/
-├─ tokens/                 tokens.json and tokens.css, the single source of values
 ├─ sources/                the user's original files, never modified
 ├─ sketches/               directions and rounds, dated
-├─ exports/                logo files and other exports, by asset, format and colour mode
-└─ brandbook/              the book (HTML, PDF)
+└─ handover/               everything that gets passed on, and nothing else
+   ├─ tokens/              tokens.json and tokens.css, the single source of values
+   ├─ exports/             logo files and other exports, by asset, format and colour mode
+   ├─ brandbook/           the book (HTML, PDF) and the Mini Brandbook
+   └─ decision-summary.md  written at handoff
 ```
 
 **Keep it as small as the project.** An essential-scope project with one thread of work needs only the hub and the tokens. Workstream files appear when the work splits. At level 1, the user doesn't need to understand this structure: Claude keeps it and hands them a starter message for the next session.
 
-**Keep the log apart from what you hand over.** The log, the sources and the sketches quote the client; the tokens, exports, book and any code get passed on. When others will read the deliverables, keep the two in separate places, each file in one only, and name both in the hub. At handoff, a decision summary goes out instead of the log: each decision with its reason, without quotes, sources or client details.
+**Keep the log apart from what you hand over.** The log, the sources and the sketches quote the client; the tokens, exports, book and any code get passed on. So what gets passed on lives in `handover/`, and each file is in one place only. If `handover/` has to live elsewhere (a shared drive, the website's code), name its place in the hub. At handoff, a decision summary goes out instead of the log: each decision with its reason, without quotes, sources or client details.
 
 ## The hub: the brand log
 
@@ -168,7 +170,7 @@ When a running project goes back to Discover or Define (a brand splits in two, t
 
 **Starter message template** (in the user's language):
 
-> Let's continue the <brand> brand with the brandbook-builder skill. Workstream: <stream>. First read <brand>-brand-log.md, log/<stream>.md and tokens/tokens.json.
+> Let's continue the <brand> brand with the brandbook-builder skill. Workstream: <stream>. First read <brand>-brand-log.md, log/<stream>.md and handover/tokens/tokens.json.
 
 ### Opening a session
 1. Read the hub, this stream's file and the tokens. Not the previous conversation, not old sketches or rounds.

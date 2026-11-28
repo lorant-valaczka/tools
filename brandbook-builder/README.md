@@ -72,7 +72,7 @@ The first reply is usually a short heads-up about the length of the process and 
 
 **To continue in a new session,** paste the starter message you got at the end of the previous session. It names the files to read, for example:
 
-> Let's continue the Morzsa brand with the brandbook-builder skill. Workstream: typography. First read morzsa-brand-log.md, log/typography.md and tokens/tokens.json.
+> Let's continue the Morzsa brand with the brandbook-builder skill. Workstream: typography. First read morzsa-brand-log.md, log/typography.md and handover/tokens/tokens.json.
 
 ## What's inside
 

@@ -11,6 +11,8 @@
 - Shorter openings when the scope is already given.
 - One layout for every book: a sidebar, a fixed colour scale and fixed type specimens, a "Mini Brandbook" page for people who won't read the book, and an Open questions page until release.
 - From published brand books: when a rule applies, downloads next to the rule, a contact block, partner use decided early, a register scale, retired elements.
+- Shorter messages: the full plan goes on a page, and everything the user has to answer counts toward about five.
+- A `handover/` folder for what gets passed on; default values are marked in the book until they are adopted.
 - The archetype lens, an optional check in Discover and Define.
 - A leaner book: the story of the decisions stays in the log, open items carry one "not final" label, and the Record chapter becomes a short list of versions.
 - Corrections change only what was named; physical surfaces get a concept before a mockup; templates and icon sets have their own tests; consent and metadata rules for photos; the audit sorts its findings before asking.

@@ -104,6 +104,8 @@ If the chapter has an exception, it is named here, and only here.
 
 **Bread:** a table. Columns: regular and strong. Rows: L, M, S, XS. Every cell holds the same five or six lines of brand text in the book's language. On mobile the two styles stack.
 
+**Defaults are marked.** When a specimen shows values that come from this skill's defaults rather than from the brand (derived colour steps, heading sizes, text tiers), the specimen carries the "not final" label and one row in the open questions until the user adopts them. On a documented brand (Path C) this holds for everything the existing material doesn't contain.
+
 ## What the book leaves out
 
 - A brand label repeated above every title. The wordmark appears once, in the navigation.

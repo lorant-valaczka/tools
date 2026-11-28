@@ -9,7 +9,7 @@ Open and look at everything the user shares (files, links, screenshots) before a
 **Handling source files.** When the user points to a folder of source files:
 - Show the inventory (what's there, which files can be used) before processing anything.
 - Never modify originals; work on copies. Prefer master files (vector sources) for extraction, and reuse good existing exports.
-- Keep the originals in `sources/` and put new exports in `exports/` (folder structure in `decision-log.md`), organised by asset, format and colour mode. Don't overwrite existing exports without the user's yes.
+- Keep the originals in `sources/` and put new exports in `handover/exports/` (folder structure in `decision-log.md`), organised by asset, format and colour mode. Don't overwrite existing exports without the user's yes.
 - Stay inside the folder the user named. Don't upload master files to outside services without explicit approval.
 - **Other people's data.** A sample quote, invoice or email often holds a third party's name, address or prices. Take the structure, not the data: don't copy it into the log or the sketches, and mask it if a specimen needs the layout.
 - If a file can't be opened or read (a format your tools can't parse, no access), say so and ask for an export (PDF or SVG). Never claim to have read a file you couldn't. Then list it in the log's inventory table, one row per item, and mark each:
@@ -76,7 +76,7 @@ These are the decisions that, when made late, forced rework in past projects. If
 | Identity texts in one place: name per language, descriptor or title, tagline, links, names and nicknames that must not be used | Otherwise they drift between surfaces | Collected in the log, reused everywhere |
 | Who owns content (copy, photos) | Blocks applications if unclear | The user |
 | Brandbook format and structure | Decided at the end, it causes a large reshuffle | HTML, chapter structure from `brandbook.md` |
-| Where values live | One source from day one | `tokens/tokens.json` plus `tokens/tokens.css` (folder structure in `decision-log.md`) |
+| Where values live | One source from day one | `handover/tokens/tokens.json` plus `handover/tokens/tokens.css` (folder structure in `decision-log.md`) |
 | Imagery, photography and icons in the first version, and where they sit in the book | Scope | Included if a top-three surface needs them |
 | Use next to other brands (partners, sponsors, co-branding) | Otherwise partners improvise | Asked; if it happens: a lockup formula or a clear "not allowed" |
 | Scope level | Sets the depth of every phase | Essential for a person or sole trader; complete otherwise |
@@ -85,12 +85,12 @@ These are the decisions that, when made late, forced rework in past projects. If
 
 ## 4. Confirm the plan
 
-One message, short, at the user's level (at levels 1 and 2, describe the steps in plain words rather than naming paths and phases):
+One message, short, at the user's level (at levels 1 and 2, describe the steps in plain words rather than naming paths and phases). The full plan goes into the log, or onto a page the user can keep; the message carries the dates and the yes it needs, and the rest in a line each. The plan covers:
 - the path (and which parts follow which path, if mixed),
 - the phases with their gates, in a line each,
 - **the schedule, counted back from any hard deadline.** When a surface goes to production before the book is finished (packaging that goes to print weeks ahead of the book), name the **freeze date**: the day the foundations that surface needs are closed. It leaves time for proofs. After it, changing one of those foundations is a decision with a cost, and the book follows the frozen values,
 - what the user will be asked to decide at each gate,
-- the deliverables (the brandbook in the agreed format, tokens, logo files, templates, a decision summary),
+- the deliverables (the brandbook in the agreed format, the Mini Brandbook, tokens, logo files, templates, a decision summary),
 - **how long it will take**: a rough number of working sessions, and a plain reminder that the process uses a lot of usage overall. As a rough guide, essential scope takes about 5–8 sessions and complete scope 10–20, more with many surfaces, several rounds or a design tool in the loop. If that's more than the user wants to invest, offer the essential scope or a smaller first version.
 - how the work continues between sessions: the files keep it, and at the end of each session they'll get a short message to start the next one (`decision-log.md`).
 
