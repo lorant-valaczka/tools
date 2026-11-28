@@ -35,7 +35,7 @@ It starts by asking what you already have. Then it builds the brand from scratch
 - design tokens (JSON and CSS), the single source of every colour, size and font value;
 - logo files in every version, with honest colour modes (RGB for screens, CMYK only from a real colour-managed export);
 - templates for the surfaces you agreed on;
-- the decision log, with every decision and the alternatives that were rejected.
+- the decision log, with every decision and the alternatives that were rejected; it stays with you, and a short decision summary goes to the people you hand the brand to.
 
 ## Highlights
 

@@ -6,7 +6,7 @@
 - Intake: public profiles, technical access, who knows the facts, and an early check that pages can be rendered.
 - A measuring recipe for benchmarks; "avoid, unless" principles; how to measure the user's own idea or sketch against the Define.
 - Develop and Build out: the user's own direction on the test set, element-by-element review, a tuning page for the mark.
-- Restarting a running project; hub with subagents; the log kept apart from the deliverables.
+- Restarting a running project; hub with subagents; the log kept apart from the deliverables, with a decision summary at handoff.
 - The log starts as a draft in the first exchange and is kept in the conversation's language.
 - Shorter openings when the scope is already given.
 - One layout for every book: a sidebar, a fixed colour scale and fixed type specimens, a "Mini Brandbook" page for people who won't read the book, and an Open questions page until release.

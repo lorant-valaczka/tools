@@ -29,7 +29,7 @@ Every area below follows the same pattern: **what to decide**, **principles** th
 
 Mark → typography → colour → grid → imagery → patterns → motion. Each derives from what came before; doing them out of order produces rules that contradict each other. Chapters can run as parallel workstreams once their foundations are closed; which can start when, and how they stay out of each other's way: `decision-log.md`.
 
-For each chapter: rule (one sentence) → specimen → values (written into the tokens) → do / don't → the reason. Usually 2–4 rounds per chapter. Close each one with the chapter checklist in `checklists.md`.
+For each chapter: when it applies (if not always) → rule (one sentence) → specimen → values (written into the tokens) → do / don't → the reason. Usually 2–4 rounds per chapter. Close each one with the chapter checklist in `checklists.md`.
 
 ## Mark
 

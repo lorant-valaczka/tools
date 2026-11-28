@@ -90,7 +90,7 @@ One message, short, at the user's level (at levels 1 and 2, describe the steps i
 - the phases with their gates, in a line each,
 - **the schedule, counted back from any hard deadline.** When a surface goes to production before the book is finished (packaging that goes to print weeks ahead of the book), name the **freeze date**: the day the foundations that surface needs are closed. It leaves time for proofs. After it, changing one of those foundations is a decision with a cost, and the book follows the frozen values,
 - what the user will be asked to decide at each gate,
-- the deliverables (the brandbook in the agreed format, tokens, logo files, templates, the log),
+- the deliverables (the brandbook in the agreed format, tokens, logo files, templates, a decision summary),
 - **how long it will take**: a rough number of working sessions, and a plain reminder that the process uses a lot of usage overall. As a rough guide, essential scope takes about 5–8 sessions and complete scope 10–20, more with many surfaces, several rounds or a design tool in the loop. If that's more than the user wants to invest, offer the essential scope or a smaller first version.
 - how the work continues between sessions: the files keep it, and at the end of each session they'll get a short message to start the next one (`decision-log.md`).
 

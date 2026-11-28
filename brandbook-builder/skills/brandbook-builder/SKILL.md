@@ -88,7 +88,7 @@ A project can also go back to an earlier phase midway: see "Restarting a running
 | 5 | Build out | chapter by chapter: mark, typography, colour, grid, imagery, (patterns, motion); each with rule, specimen, values, do/don't; usually 2–4 rounds per chapter | finished chapters, tokens | each chapter closed with the checklist |
 | 6 | Apply | real surfaces in a deliberate order | applications | review per surface; rule changes written back to the book |
 | 7 | Audit | the whole system read end to end | numbered list of errors, stale values, contradictions | user answers each point ("1B, 2A…") |
-| 8 | Brandbook and handoff | assemble, export, document | brandbook, tokens, asset files, templates, decision log | closing checklist passes |
+| 8 | Brandbook and handoff | assemble, export, document | brandbook, tokens, asset files, templates, decision summary | closing checklist passes |
 
 On Path C, phase 4 is skipped when documenting; on a refresh it becomes 2–3 change levels (light touch, evolution, bold) shown on the same test set next to the current brand.
 
@@ -146,7 +146,7 @@ The final deliverable is a **brandbook**: the rules, specimens and values someon
 
 Minimum contents (anything less is not a brandbook): idea and voice · mark usage · typography with roles · colour with roles and contrast · layout grid and spacing · at least three real applications · tokens from one source · a "Mini Brandbook" page for people who won't read the book. Imagery, patterns, motion and secondary colours are optional, except where a key surface depends on them: motion and interaction states for a digital-first brand, photography for a hotel or restaurant. Structure, formats and the chapter pattern are in `references/brandbook.md`.
 
-Delivered alongside the book: token files, logo files (every variant, SVG and PNG, the small-size cut, favicon and avatar), templates for the agreed surfaces, font and image licence notes, and the decision log. When any reader is at level 1 or 2, also: a who-gets-which-file page, ready-to-forward messages for the suppliers involved, and a glossary.
+Delivered alongside the book: token files, logo files (every variant, SVG and PNG, the small-size cut, favicon and avatar), templates for the agreed surfaces, font and image licence notes, and a decision summary: each decision with its reason, drawn from the log, without quotes, sources or client details. The log itself stays with the project. When any reader is at level 1 or 2, also: a who-gets-which-file page, ready-to-forward messages for the suppliers involved, and a glossary.
 
 ## Sessions and parallel work
 

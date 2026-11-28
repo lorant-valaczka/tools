@@ -74,7 +74,7 @@ Always use this layout. Use another only when the user explicitly asks for it.
 
 One scrolling page that lets someone with no branding background use the brand correctly, without opening the book. No tokens, scales, measurements or trade terms. In this order, a few short sentences each: the brand in one sentence · which logo when, with the download · the main colours, each with one code to copy · the typefaces, what each is for, and the substitute in Canva or Word · how we talk (two or three right / wrong pairs) · which pictures to choose · three or four real applications · the most common mistakes, shown · who gets which file, and who to ask.
 
-It has its own link and opens without the sidebar, so it can be sent alone. It is built from the same tokens, texts and files as the book, never written separately. It is the one named exception to "the same information twice" and to layering rules instead of writing two books. Empty sections are left out.
+It has its own link and opens without the sidebar, so it can be sent alone. In a book that isn't HTML, it is a file or frame of its own, with the same content in the same order. It is built from the same tokens, texts and files as the book, never written separately. It is the one named exception to "the same information twice" and to layering rules instead of writing two books. Empty sections are left out.
 
 ## Open questions (until release)
 
