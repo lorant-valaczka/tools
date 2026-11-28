@@ -81,7 +81,8 @@ skills/brandbook-builder/
 ├─ SKILL.md                         the process: paths, phases, gates, ground rules
 ├─ LICENSE.txt                      licence notice (full terms in LICENSE at the root)
 ├─ assets/
-│  └─ archetypes.json               data for the archetype lens, in English and Hungarian
+│  ├─ archetypes.json               data for the archetype lens, in English and Hungarian
+│  └─ book-template/                the brandbook and the Mini Brandbook, ready to fill
 └─ references/
    ├─ intake.md                     materials, paths, brief questions, defaults
    ├─ communication-levels.md       the three levels, plain-language examples, glossary

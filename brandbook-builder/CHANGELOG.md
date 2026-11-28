@@ -9,7 +9,7 @@
 - Restarting a running project; hub with subagents; the log kept apart from the deliverables, with a decision summary at handoff.
 - The log starts as a draft in the first exchange and is kept in the conversation's language.
 - Shorter openings when the scope is already given.
-- One layout for every book: a sidebar, a fixed colour scale and fixed type specimens, a "Mini Brandbook" page for people who won't read the book, and an Open questions page until release.
+- One layout for every book, with a template to fill: a sidebar, a fixed colour scale and fixed type specimens, a "Mini Brandbook" page for people who won't read the book, and an Open questions page until release.
 - From published brand books: when a rule applies, downloads next to the rule, a contact block, partner use decided early, a register scale, retired elements.
 - Shorter messages: the full plan goes on a page, and everything the user has to answer counts toward about five.
 - A `handover/` folder for what gets passed on; default values are marked in the book until they are adopted.

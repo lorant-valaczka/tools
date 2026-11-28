@@ -48,6 +48,7 @@ Read each one when its phase starts, not all up front.
 | `references/existing-brand.md` | Path B or C: completing, documenting or refreshing an existing brand, or applying it to a product or design system |
 | `references/applications.md` | Choosing the test set for directions; applying the brand to real surfaces |
 | `references/brandbook.md` | Agreeing the brandbook format at intake; assembling the book at the end: layout, chapters, downloads and colour modes, optional modules |
+| `assets/book-template/` | When assembling the brandbook in HTML: the two files to start from (`references/brandbook.md`) |
 | `references/checklists.md` | Audit, closing each chapter, handoff; pitfalls that became rules |
 
 ## Step 0: ask about existing materials first

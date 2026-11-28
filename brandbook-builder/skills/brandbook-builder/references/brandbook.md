@@ -35,6 +35,8 @@ Web references and inspiration used during the design belong in the log, not in 
 
 Always use this layout. Use another only when the user explicitly asks for it.
 
+**Start from the template.** Copy the two files in `assets/book-template/` into `handover/brandbook/`: `brandbook.html` and `mini-brandbook.html`. Paste the brand's values, fill the JSON block (labels in the book's language, colours, typefaces, scales, open questions) and replace every `{{...}}`; delete the chapters that don't apply. The navigation, the fixed specimens and the Open questions page are drawn from that data, so don't write them by hand or restyle them. The red bar at the bottom lists what is missing; a book isn't delivered while it shows. At release, set `"release": true` and empty the question list.
+
 - **Desktop: a persistent navigation panel on the left.** At its top: the wordmark, a small "Brand guidelines" label (a monospace or caps label style works well), and the date of the last update with the version number.
 - **Chapter numbers only in the navigation.** Page headers show the title alone; numbers repeated in both places are noise.
 - **Each chapter opens with a large header** holding its title. A brand-colour header is an option, and under a one-accent colour rule it can be the surface's single coloured element.
@@ -74,7 +76,7 @@ Always use this layout. Use another only when the user explicitly asks for it.
 
 One scrolling page that lets someone with no branding background use the brand correctly, without opening the book. No tokens, scales, measurements or trade terms. In this order, a few short sentences each: the brand in one sentence · which logo when, with the download · the main colours, each with one code to copy · the typefaces, what each is for, and the substitute in Canva or Word · how we talk (two or three right / wrong pairs) · which pictures to choose · three or four real applications · the most common mistakes, shown · who gets which file, and who to ask.
 
-It has its own link and opens without the sidebar, so it can be sent alone. In a book that isn't HTML, it is a file or frame of its own, with the same content in the same order. It is built from the same tokens, texts and files as the book, never written separately. It is the one named exception to "the same information twice" and to layering rules instead of writing two books. Empty sections are left out.
+It has its own link and opens without the sidebar, so it can be sent alone. In a book that isn't HTML, it is a file or frame of its own, with the same content in the same order. It is built from the same tokens, texts and files as the book, never written separately. The substitute it names is the fallback from the typography chapter; the "never for" list doesn't apply to it. It is the one named exception to "the same information twice" and to layering rules instead of writing two books. Empty sections are left out.
 
 ## Open questions (until release)
 
@@ -96,9 +98,9 @@ If the chapter has an exception, it is named here, and only here.
 
 ## Fixed specimens
 
-**Colour scale** (one way in every book): one column per colour family, steps from dark to light, full-width bands with no gap; the name on the left, the value on the right, text in the readable colour. One switch for the whole scale: HEX, RGB, and CMYK or Pantone only where verified. Clicking a band copies its value. On mobile the families stack. Layout after the IBM Design Language colour page. Ten steps (10 to 100) by default; more or fewer if the user asks or the brand already has a scale. Semantic colours (error, success, warning, info) can have fewer: only the steps that are used.
+**Colour scale** (one way in every book): one column per colour family, steps from dark to light, full-width bands with no gap; the name on the left, the value on the right, text in black or white, whichever contrasts more. One switch for the whole scale: HEX, RGB, and CMYK or Pantone only where verified. Clicking a band copies its value. On mobile the families stack. Layout after the IBM Design Language colour page. Ten steps (10 to 100) by default; more or fewer if the user asks or the brand already has a scale. Semantic colours (error, success, warning, info) can have fewer: only the steps that are used.
 
-**Typefaces:** One card per family, as many as the brand uses: Display and Bread (body text) first, then any other with its own role (monospace, condensed). With a single family, one card covers both roles; the Display and Bread specimens stay. Each card: a large "Aa" as outlined SVG, the family's name set in itself, and two or three sentences on what it is for and why it fits the brand.
+**Typefaces:** One card per family, as many as the brand uses: Display and Bread (body text) first, then any other with its own role (monospace, condensed). With a single family, one card covers both roles; the Display and Bread specimens stay. Each card: a large "Aa" as outlined SVG, the family's name set in itself, and two or three sentences on what it is for and why it fits the brand. Without the font file the "Aa" can't be outlined: leave it empty, name the open question on the card, and the template shows live text with a "not final" label.
 
 **Display:** one row per level (H1 to H6) at real size, all with the same brand text set in two or three lines, with accented capitals under descenders; size, line-height, tracking and weight beside it. A segmented control switches Desktop / Mobile, so both scales can be seen on any screen; on a narrow screen Mobile is the starting state. If the brand has both modes, specimens use the same control for Light / Dark.
 

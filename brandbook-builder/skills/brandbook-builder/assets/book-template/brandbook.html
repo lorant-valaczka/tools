@@ -1,0 +1,206 @@
+<!doctype html>
+<!-- Brandbook Builder book template. Fill it, don't restyle it.
+     1. Paste the brand's values into "brand values" (generated from tokens.css) and its @font-face rules.
+     2. Fill the JSON block "book": colour families, typefaces, scales, open questions, labels in the book's language.
+     3. Replace every {{...}}; delete the chapters and blocks the brand doesn't need. The bar at the bottom counts what is left.
+     The navigation, the specimens and the Open questions page are built from this file; don't write them by hand. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{Brand}} brandbook</title>
+<style id="brand-values">
+/* @font-face rules go here: files next to the book, or base64. Nothing is loaded from another server. */
+:root,[data-mode="light"]{--text:#1a1a1a;--text-2:#555;--line:#dedede;--bg:#fff;--panel:#f6f6f6;--focus:#2563b0}
+[data-mode="dark"]{--text:#f2f2f2;--text-2:#b5b5b5;--line:#3a3a3a;--bg:#161616;--panel:#202020;--focus:#7fb2f0}
+:root{--display:Georgia,"Times New Roman",serif;--display-weight:600;--body:system-ui,-apple-system,"Segoe UI",sans-serif;--strong:700}
+</style>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:400 16px/24px var(--body)}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:var(--bg);padding:8px 16px}
+aside{position:fixed;inset:0 auto 0 0;width:256px;padding:32px 24px;border-right:1px solid var(--line);background:var(--panel);overflow:auto;display:flex;flex-direction:column;z-index:2}
+.wm{font:var(--display-weight) 28px/1.15 var(--display)}.wm img,.wm svg{max-width:100%;max-height:56px;display:block}
+aside small{display:block;color:var(--text-2);font-size:12px;line-height:18px;margin:4px 0 32px}
+nav a{display:block;padding:6px 0;color:var(--text-2);text-decoration:none}nav a.s{padding-left:24px;font-size:14px;line-height:21px}nav a:hover,nav a[aria-current]{color:var(--text);font-weight:var(--strong)}
+.ex{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}.n{background:var(--text);color:var(--bg);border-radius:10px;padding:1px 8px;font-size:12px;font-weight:400}
+.foot{margin-top:auto;padding-top:32px;display:grid;gap:8px}
+main{margin-left:256px;padding:0 64px 96px;max-width:1344px}.chapter>header h1,#questions>header h1{font:var(--display-weight) 60px/1.03 var(--display);letter-spacing:-.025em;margin:0;padding:96px 0 48px;overflow-wrap:anywhere}
+section.b{padding:32px 0;scroll-margin-top:16px}h2{font:var(--display-weight) 28px/1.15 var(--display);margin:0 0 8px}h3{font-size:16px;margin:24px 0 8px}
+.lead,.when,.why{max-width:640px;margin:0 0 24px;color:var(--text-2)}.when{margin-bottom:4px;font-size:14px;line-height:21px}a{color:inherit}
+.tasks{padding:0;list-style:none;font-size:18px;line-height:26px}.tasks li{padding:8px 0}
+.panel{background:var(--panel);padding:32px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:32px}
+.nf{display:inline-block;vertical-align:middle;margin-left:8px;border:1px solid currentColor;border-radius:3px;padding:0 6px;font:400 12px/18px var(--body);letter-spacing:0;text-decoration:none;white-space:nowrap}
+.seg{display:inline-flex;margin:0 16px 0 0;max-width:100%;flex-wrap:wrap}.seg button,.btn{font:inherit;font-size:14px;line-height:21px;padding:8px 24px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;text-decoration:none;text-align:center}.seg button+button{border-left:0}.seg [aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.specimen{background:var(--bg);color:var(--text)}.specimen[data-mode]{padding:24px 32px}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));row-gap:16px;align-items:start}.fam h3{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden;margin:0}
+.sw{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:52px;align-items:center;padding:8px 16px;border:0;font:14px/21px ui-monospace,Menlo,Consolas,monospace;cursor:pointer;text-align:left;white-space:nowrap}.sw b{font-weight:400;border-bottom:2px solid}
+.face svg,.face .aa{display:block;height:200px;max-width:100%;margin:16px 0 32px}.face .aa{font-size:200px;line-height:200px;overflow:hidden}.face .fn{font-size:36px;line-height:1.15;margin:0 0 12px;overflow-wrap:anywhere}.face p:last-child{margin:0;max-width:480px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:24px 32px 24px 0;border-top:1px solid var(--line)}th{width:152px;font-weight:var(--strong)}thead th{border:0;padding-bottom:12px;width:auto}thead th:first-child{width:152px}th small{display:block;font-weight:400;font-size:12px;line-height:18px;color:var(--text-2);margin-top:4px}td p{margin:0}
+.d{font-family:var(--display);font-weight:var(--display-weight);max-width:16.5em;overflow-wrap:break-word}.phone{max-width:390px}
+.do{border-top:3px solid #2e7d32}.dont{border-top:3px solid #b3261e}.do,.dont{padding-top:12px}.do:before{content:"✓";font-weight:700}.dont:before{content:"✕";font-weight:700}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:12px}summary{cursor:pointer}
+.q{padding:24px 0;border-top:1px solid var(--line);scroll-margin-top:16px;max-width:800px}.q p{margin:4px 0}.q ol{margin:8px 0;padding-left:24px;list-style:upper-alpha}
+#left{position:fixed;inset:auto 0 0 0;z-index:8;background:#7a1f1f;color:#fff;padding:8px 24px;font-size:14px;line-height:21px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}#mb{display:none}.ph{display:none}
+@media(max-width:860px){#mb{display:block;position:fixed;top:12px;right:12px;z-index:3;padding:10px 16px;border:1px solid var(--line);background:var(--bg);font:inherit;color:inherit}aside{visibility:hidden;width:100%}aside.open{visibility:visible}main{margin:0;padding:0 20px 64px}.chapter>header h1,#questions>header h1{font-size:36px;padding:96px 0 24px}.scale{grid-template-columns:minmax(0,1fr);gap:16px}.panel{padding:24px 20px}.specimen[data-mode]{padding:16px}
+table,tbody,tr,th,td{display:block;width:100%}thead{display:none}th{padding:24px 0 8px}td{border:0;padding:8px 0 16px}td[data-m]:before{content:attr(data-m);display:block;font-size:12px;line-height:18px;color:var(--text-2)}}
+@media print{aside,#mb,#left,.seg,.skip,.foot{display:none!important}main{margin:0;padding:0;max-width:none}.ph{display:block;border-bottom:1px solid #999;padding-bottom:8px;font-size:12px}.chapter+.chapter,#questions{break-before:page}.sw,.panel{print-color-adjust:exact;-webkit-print-color-adjust:exact}.chapter>header h1{padding:24px 0}section.b{break-inside:auto}tr,.face,.q{break-inside:avoid}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-ui="skip"></a>
+<button id="mb" aria-expanded="false" aria-controls="sb"></button>
+<aside id="sb">
+  <!-- The wordmark as outlined SVG. Without a logo file, leave the name as plain text with a "not final" label. -->
+  <div class="wm">{{Brand}}</div><small id="meta"></small>
+  <nav id="nav"></nav><nav class="ex" id="ex"></nav>
+  <div class="foot"><div id="theme"></div><button class="btn" id="print"></button></div>
+</aside>
+<main id="main" tabindex="-1">
+<p class="ph" id="ph"></p>
+
+<!-- Every chapter: data-num and data-nav make the navigation; a .b with an id and an h2 becomes a sub-item. -->
+<div class="chapter" id="idea" data-num="0" data-nav="{{Idea and voice}}">
+  <header><h1>{{Idea and voice}}</h1></header>
+  <section class="b" id="idea-who"><h2>{{Who we are}}</h2><p class="lead">{{Positioning, in the readers' words}}</p></section>
+</div>
+
+<div class="chapter" id="start" data-num="0.1" data-nav="{{Quick start}}">
+  <header><h1>{{Quick start}}</h1></header>
+  <section class="b"><ul class="tasks">
+    <li><a href="#colour">{{I'm sending something to the printer}}</a> → {{Colour, and the file it needs}}</li>
+    <li><a href="#type">{{I'm making a post}}</a> → {{Typography, and the file it needs}}</li>
+  </ul></section>
+</div>
+
+<div class="chapter" id="mark" data-num="1" data-nav="{{Mark}}">
+  <header><h1>{{Mark}}</h1></header>
+  <!-- The rule block: copy it for every rule. Leave out what doesn't apply. -->
+  <section class="b" id="mark-use">
+    <p class="when">{{When it applies}}</p>
+    <h2>{{The rule in one sentence}}<a class="nf" data-q="logo"></a></h2>
+    <div class="panel">{{Specimen: the real artwork}}</div>
+    <div class="grid"><div class="do"><p>{{Do}}</p></div><div class="dont"><p>{{Don't}}</p></div></div>
+    <p class="why">{{Why, in one or two sentences}}</p>
+    <details><summary data-ui="specialists"></summary><p>{{Values, read from the tokens}}</p></details>
+  </section>
+</div>
+
+<div class="chapter" id="type" data-num="2" data-nav="{{Typography}}">
+  <header><h1>{{Typography}}</h1></header>
+  <section class="b" id="faces"><h2 data-ui="faces"></h2><p class="lead">{{One sentence on the families}}</p><div class="grid" data-specimen="faces"></div></section>
+  <section class="b" id="display"><h2 data-ui="display"></h2><p class="lead">{{One sentence on the scale}}</p><div data-specimen="display"></div></section>
+  <section class="b" id="bread"><h2 data-ui="bread"></h2><p class="lead">{{One sentence on body text}}</p><div data-specimen="bread"></div></section>
+</div>
+
+<div class="chapter" id="colour" data-num="3" data-nav="{{Colour}}">
+  <header><h1>{{Colour}}</h1></header>
+  <section class="b" id="scale"><h2 data-ui="scale"></h2><p class="lead">{{One sentence on the colours}}</p><div data-specimen="scale"></div></section>
+</div>
+
+<div class="chapter" id="layout" data-num="4" data-nav="{{Layout and grid}}"><header><h1>{{Layout and grid}}</h1></header><section class="b"><p class="lead">{{Spacing and grids}}</p></section></div>
+<div class="chapter" id="applications" data-num="8" data-nav="{{Applications}}"><header><h1>{{Applications}}</h1></header><section class="b"><p class="lead">{{Three real applications}}</p></section></div>
+<div class="chapter" id="downloads" data-num="T" data-nav="{{Tokens and downloads}}"><header><h1>{{Tokens and downloads}}</h1></header><section class="b" id="contact"><h2>{{Who to ask}}</h2><p class="lead">{{Name, what they approve, how long it takes}}</p></section></div>
+<div class="chapter" id="versions" data-num="R" data-nav="{{Versions}}"><header><h1>{{Versions}}</h1></header><section class="b"><p class="lead">{{0.1 · date · what changed for the reader}}</p></section></div>
+
+<div id="questions" hidden><header><h1 data-ui="questions"></h1></header><section class="b"><p class="lead" data-ui="questionsLead"></p><div id="qlist"></div></section></div>
+</main>
+
+<script type="application/json" id="book">
+{
+  "brand": "{{Brand}}", "label": "Brand guidelines", "version": "0.1", "date": "{{date}}",
+  "release": false, "modes": ["light"], "mini": "mini-brandbook.html",
+  "ui": { "skip": "Skip to content", "menu": "Menu", "close": "Close", "print": "Save as PDF", "mini": "Mini Brandbook", "questions": "Open questions", "questionsLead": "Shown until release.", "decides": "Decides", "blocks": "Blocks", "recommended": "recommended", "notFinal": "not final", "specialists": "For specialists", "copied": "Copied", "copyFailed": "Couldn't copy", "light": "Light", "dark": "Dark", "desktop": "Desktop", "mobile": "Mobile", "size": "Size", "tracking": "tracking", "scale": "Colour scale", "faces": "Typefaces", "display": "Display", "bread": "Bread" },
+  "families": [
+    { "name": "{{Family}}", "q": "scale", "steps": [
+      { "n": "100", "hex": "#1A1A1A" }, { "n": "90", "hex": "#2B2B2B" }, { "n": "80", "hex": "#3D3D3D" }, { "n": "70", "hex": "#525252" }, { "n": "60", "hex": "#686868", "brand": true },
+      { "n": "50", "hex": "#808080" }, { "n": "40", "hex": "#9C9C9C" }, { "n": "30", "hex": "#BBBBBB" }, { "n": "20", "hex": "#D8D8D8" }, { "n": "10", "hex": "#F0F0F0" } ] }
+  ],
+  "faces": [
+    { "role": "Display", "name": "{{Display face}}", "css": "var(--display)", "weight": 600, "aa": "", "text": "{{What it is for and why it fits}}" },
+    { "role": "Bread", "name": "{{Body face}}", "css": "var(--body)", "weight": 400, "aa": "", "text": "{{What it is for and why it fits}}" }
+  ],
+  "display": { "q": "", "text": "{{Brand text that sets in two or three lines, with accented capitals under descenders}}", "weightName": "SemiBold 600",
+    "desktop": [ ["H1", 48, 1.05, -0.02], ["H2", 36, 1.08, -0.02], ["H3", 28, 1.15, -0.01], ["H4", 22, 1.2, -0.01], ["H5", 18, 1.25, 0], ["H6", 16, 1.25, 0] ],
+    "mobile": [ ["H1", 28, 1.15, -0.01], ["H2", 24, 1.18, -0.01], ["H3", 22, 1.2, -0.01], ["H4", 20, 1.25, 0], ["H5", 18, 1.25, 0], ["H6", 16, 1.25, 0] ] },
+  "bread": { "q": "", "text": "{{Five or six lines of brand text in the book's language, the same in every cell}}",
+    "styles": [ ["Regular", 400], ["Strong", 700] ],
+    "levels": [ ["L", 18, 26], ["M", 16, 24], ["S", 14, 21], ["XS", 12, 18] ] },
+  "questions": [
+    { "id": "logo", "q": "{{Question}}", "options": ["{{Recommended option}}", "{{Other option}}"], "decides": "{{Name}}", "blocks": "{{What it blocks}}", "chapter": "mark" },
+    { "id": "scale", "q": "{{Are the derived steps adopted?}}", "options": ["{{Yes}}", "{{No, only the marked ones}}"], "decides": "{{Name}}", "blocks": "{{What it blocks}}", "chapter": "colour" }
+  ]
+}
+</script>
+<script>
+(function(){
+'use strict';
+var B=JSON.parse(document.getElementById('book').textContent),U=B.ui,$=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))},problems=[];
+function el(t,a,k){var e=document.createElement(t);Object.keys(a||{}).forEach(function(n){if(n==='text')e.textContent=a[n];else if(n==='html')e.innerHTML=a[n];else if(a[n]!==undefined&&a[n]!=='')e.setAttribute(n,a[n])});(k||[]).forEach(function(c){if(c)e.appendChild(c)});return e}
+$$('[data-ui]').forEach(function(e){e.textContent=U[e.dataset.ui]||''});
+$('#meta').innerHTML='';[B.label,B.version+' · '+B.date].forEach(function(t,i){if(i)$('#meta').appendChild(el('br'));$('#meta').appendChild(document.createTextNode(t))});
+$('#ph').textContent=B.brand+' · '+B.label+' · '+B.version+' · '+B.date;
+var ids=B.questions.map(function(q){return q.id}),open=!B.release&&B.questions.length>0;
+function label(q){if(ids.indexOf(q)<0){problems.push('label without an open question: '+q);return null}var a=el(open?'a':'span',{'class':'nf',text:U.notFinal,href:open?'#q-'+q:undefined});return a}
+$$('.nf[data-q]').forEach(function(e){var n=label(e.dataset.q);if(n)e.replaceWith(n);else e.remove()});
+function seg(opts,cur,fn,name){var w=el('div',{'class':'seg',role:'group','aria-label':name});opts.forEach(function(o){var b=el('button',{type:'button',text:o[1],'aria-pressed':String(o[0]===cur)});b.onclick=function(){$$('button',w).forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});fn(o[0])};w.appendChild(b)});return w}
+function mark(h,q){if(q){var n=label(q);if(n)h.appendChild(n)}}
+function copy(v,done){function ok(){done(true)}function fb(){var t=el('textarea');t.value=v;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();var r=false;try{r=document.execCommand('copy')}catch(e){}t.remove();done(r)}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(v).then(ok,fb);else fb()}
+function rgb(h){return[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)})}
+function lum(h){var c=rgb(h).map(function(v){v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function ink(h){var l=lum(h);return 1.05/(l+.05)>=(l+.05)/.05?'#fff':'#000'}
+/* colour scale */
+$$('[data-specimen=scale]').forEach(function(box){
+  var kinds=[['hex','HEX'],['rgb','RGB']],cur='hex',all=[];
+  ['cmyk','pantone'].forEach(function(k){if(B.families.some(function(f){return f.steps.some(function(s){return s[k]})}))kinds.push([k,k==='cmyk'?'CMYK':'Pantone'])});
+  function val(s,k){return k==='hex'?s.hex.toUpperCase():k==='rgb'?rgb(s.hex).join(', '):(s[k]||'–')}
+  box.appendChild(seg(kinds,cur,function(k){cur=k;all.forEach(function(x){x.v.textContent=val(x.s,k)})},U.scale));
+  var g=el('div',{'class':'scale'});
+  B.families.forEach(function(f){var c=el('div',{'class':'fam'},[el('h3',{text:f.name})]);
+    f.steps.forEach(function(s){var v=el('span',{text:val(s,cur),'aria-live':'polite'}),nm=el(s.brand?'b':'span',{text:f.name+' '+s.n}),b=el('button',{type:'button','class':'sw',style:'background:'+s.hex+';color:'+ink(s.hex)},[nm,v]);
+      b.onclick=function(){if(val(s,cur)==='–')return;copy(cur==='rgb'?'rgb('+val(s,cur)+')':val(s,cur),function(r){v.textContent=r?U.copied:U.copyFailed;setTimeout(function(){v.textContent=val(s,cur)},1200)})};all.push({s:s,v:v});c.appendChild(b)});
+    g.appendChild(c)});
+  box.appendChild(g);B.families.map(function(f){return f.q}).filter(function(q,i,a){return q&&a.indexOf(q)===i}).forEach(function(q){mark($('h2',box.closest('section')),q)})});
+/* typefaces */
+$$('[data-specimen=faces]').forEach(function(box){B.faces.forEach(function(f){
+  var c=el('div',{'class':'face panel'},[el('strong',{text:f.role})]);if(f.q)mark($('strong',c),f.q);
+  if(f.aa)c.appendChild(el('div',{html:f.aa}).firstElementChild);else{c.appendChild(el('span',{'class':'aa',text:'Aa',style:'font-family:'+f.css+';font-weight:'+f.weight}));if(!f.q)problems.push('no outlined Aa for '+f.name+': add the SVG, or an open question')}
+  c.appendChild(el('p',{'class':'fn',text:f.name,style:'font-family:'+f.css+';font-weight:'+f.weight}));c.appendChild(el('p',{text:f.text}));box.appendChild(c)})});
+/* controls shared by the type specimens */
+function controls(box,withSize,draw){
+  var state={size:matchMedia('(max-width:860px)').matches?'mobile':'desktop'},bar=el('div',{'class':'bar',style:'margin-bottom:16px'}),sp=el('div',{'class':'specimen'});
+  if(withSize)bar.appendChild(seg([['desktop',U.desktop],['mobile',U.mobile]],state.size,function(k){state.size=k;draw(sp,state)},U.display));
+  if(B.modes.length>1)bar.appendChild(seg([['light',U.light],['dark',U.dark]],document.documentElement.dataset.mode||B.modes[0],function(k){sp.dataset.mode=k},U.light+' / '+U.dark));
+  if(bar.firstChild)box.appendChild(bar);box.appendChild(sp);draw(sp,state)}
+$$('[data-specimen=display]').forEach(function(box){mark($('h2',box.closest('section')),B.display.q);controls(box,true,function(sp,st){sp.textContent='';var tb=el('tbody');
+  B.display[st.size].forEach(function(r){var px=Math.round(r[1]*r[2]);tb.appendChild(el('tr',{},[el('th',{scope:'row',html:''},[document.createTextNode(r[0]),el('small',{text:r[1]+' / '+px+' px'}),el('small',{text:U.tracking+' '+String(r[3]).replace('-','−')+(r[3]?' em':'')}),el('small',{text:B.display.weightName})]),el('td',{},[el('p',{'class':'d'+(st.size==='mobile'?' phone':''),text:B.display.text,style:'font-size:'+r[1]+'px;line-height:'+px+'px;letter-spacing:'+r[3]+'em'})])]))});
+  sp.appendChild(el('table',{},[tb]))})});
+$$('[data-specimen=bread]').forEach(function(box){mark($('h2',box.closest('section')),B.bread.q);controls(box,false,function(sp){var S=B.bread.styles,tb=el('tbody');
+  B.bread.levels.forEach(function(l){tb.appendChild(el('tr',{},[el('th',{scope:'row'},[document.createTextNode(l[0]),el('small',{text:l[1]+' / '+l[2]+' px'})])].concat(S.map(function(s){return el('td',{'data-m':s[0]+' · '+s[1]},[el('p',{text:B.bread.text,style:'font-size:'+l[1]+'px;line-height:'+l[2]+'px;font-weight:'+s[1]+';max-width:'+l[1]*27+'px'+(s[2]?';color:'+s[2]:'')})])}))))});
+  sp.appendChild(el('table',{},[el('thead',{},[el('tr',{},[el('th',{text:U.size})].concat(S.map(function(s){return el('th',{text:s[0]+' · '+s[1]})})))]),tb]))})});
+/* open questions */
+if(open){$('#questions').hidden=false;B.questions.forEach(function(q){var ol=el('ol');q.options.forEach(function(o,i){ol.appendChild(el('li',{text:o+(i===0&&q.options.length>1?' ('+U.recommended+')':'')}))});
+  var ch=document.getElementById(q.chapter);if(!ch)problems.push('open question without a chapter: '+q.id);
+  $('#qlist').appendChild(el('div',{'class':'q',id:'q-'+q.id,tabindex:'-1'},[el('h2',{text:q.q}),q.options.length?ol:null,el('p',{text:U.decides+': '+q.decides+' · '+U.blocks+': '+q.blocks}),ch?el('p',{},[el('a',{href:'#'+q.chapter,text:'→ '+(ch.dataset.nav||q.chapter)})]):null]))})}
+else $('#questions').remove();
+/* navigation */
+var nav=$('#nav');$$('.chapter').forEach(function(c){nav.appendChild(el('a',{href:'#'+c.id,text:c.dataset.num+' '+c.dataset.nav}));$$('section.b[id]',c).forEach(function(s){var h=$('h2',s);if(h){var k=h.cloneNode(true);$$('.nf',k).forEach(function(x){x.remove()});nav.appendChild(el('a',{'class':'s',href:'#'+s.id,text:k.textContent.trim()}))}})});
+var ex=$('#ex');ex.appendChild(el('a',{href:B.mini,text:U.mini}));if(open)ex.appendChild(el('a',{href:'#questions'},[document.createTextNode(U.questions+' '),el('span',{'class':'n',text:String(B.questions.length)})]));
+if(B.modes.length>1){document.documentElement.dataset.mode=B.modes[0];$('#theme').appendChild(seg([['light',U.light],['dark',U.dark]],B.modes[0],function(k){document.documentElement.dataset.mode=k},U.light+' / '+U.dark))}
+$('#print').textContent=U.print;$('#print').onclick=function(){print()};addEventListener('beforeprint',function(){$$('details').forEach(function(d){d.open=true})});
+var mb=$('#mb'),sb=$('#sb'),main=$('#main');mb.textContent=U.menu;
+function menu(o){sb.classList.toggle('open',o);mb.setAttribute('aria-expanded',String(o));mb.textContent=o?U.close:U.menu;if(o)$('a',sb).focus()}
+mb.onclick=function(){menu(!sb.classList.contains('open'))};
+document.addEventListener('keydown',function(e){if(!sb.classList.contains('open'))return;if(e.key==='Escape'){menu(false);mb.focus()}if(e.key==='Tab'){var f=[mb].concat($$('a,button',sb)).filter(function(x){return x.offsetParent!==null||x===mb}),i=f.indexOf(document.activeElement),n=e.shiftKey?i-1:i+1;e.preventDefault();f[(n+f.length)%f.length].focus()}});
+var links=$$('a[href^="#"]',sb);links.forEach(function(a){a.addEventListener('click',function(){if(sb.classList.contains('open')){menu(false);var t=document.querySelector(a.hash);if(t){t.setAttribute('tabindex','-1');t.focus()}}})});
+function spy(){var c=links[0];links.forEach(function(a){var t=document.querySelector(a.hash);if(t&&t.getBoundingClientRect().top<160)c=a});links.forEach(function(a){if(a===c)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}addEventListener('scroll',spy,{passive:true});spy();
+/* what is still missing: shown until nothing is */
+$$('a[href^="#"]').forEach(function(a){if(a.hash.length>1&&!document.getElementById(a.hash.slice(1)))problems.push('link without a target: '+a.hash)});
+if(B.release&&B.questions.length)problems.push('release with '+B.questions.length+' open questions');
+var left=((document.title+main.textContent+sb.textContent).match(/\{\{/g)||[]).length;if(left)problems.unshift(left+' placeholders left');
+if(problems.length)document.body.appendChild(el('div',{id:'left',role:'status',text:problems.join(' · ')}));
+})();
+</script>
+</body>
+</html>
