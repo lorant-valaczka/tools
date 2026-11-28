@@ -10,6 +10,8 @@
 - The log starts as a draft in the first exchange and is kept in the conversation's language.
 - Shorter openings when the scope is already given; a decision list counts as one question.
 - The archetype lens, an optional check in Discover and Define.
+- A leaner book: the story of the decisions stays in the log, open items carry one "not final" label, and the Record chapter becomes a short list of versions.
+- Corrections change only what was named; physical surfaces get a concept before a mockup; templates and icon sets have their own tests; consent and metadata rules for photos; the audit sorts its findings before asking.
 - The version is stated in SKILL.md.
 
 ## 1.5.0

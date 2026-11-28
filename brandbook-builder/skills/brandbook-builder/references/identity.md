@@ -128,9 +128,11 @@ Check where it must appear: an app icon, favicon or avatar needs a compact form.
 - **Photography:** subject, light, colour treatment, cropping, people or no people, own photos or stock; with do / don't examples.
 - **Illustration:** style, line weight, colour use, level of detail.
 - **Icons:** grid (for example 24 px), stroke weight, corners and caps, filled or outline; consistent with the mark's geometry.
+- **Blind check for icons and pattern elements:** show each one without its name, in random order, large and at the size of use, to someone who hasn't seen them: a person, or a fresh subagent that gets only the images and the brand's field. Ask what it is. Redraw or drop what gets misread, unless it only has to work as a form. It's a hint, not a measurement: two runs on the same drawing can differ.
 - **Data visualisation:** colour order, neutral defaults, the rule for highlighting.
 - In digital brands, imagery rules are often interaction rules (what happens on hover or when opened). They can live in the Motion chapter instead.
 - **Rights:** a licence or proof of ownership for every image used in the book and the templates.
+- **People and places:** a recognisable face, home or workplace needs that person's consent for this use. Record each consent once, with its scope, so nobody asks again. Remove location and other metadata (EXIF, XMP, IPTC) from every photo before it goes into the book or online; the original stays in `sources/`.
 
 ## Patterns and graphic elements (optional)
 

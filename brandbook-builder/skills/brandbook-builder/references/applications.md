@@ -24,10 +24,12 @@ If that happens before the book is finished, the surface's foundations get a fre
 1. **Small identity surfaces**, as soon as the mark and colour are closed: avatar, favicon, app icon, link-preview (OG) image. They are quick and expose small-size problems early.
 2. **Dense typography:** a document, report page, CV or menu. This tests the typeface, the diacritics and the small sizes.
 3. **Templates before content:** deck masters (cover, divider, closing, the content layouts), social templates, document templates. When templates are built in the middle of real content work, the result is one-off components that don't fit together.
+   **A template is finished when it survives real content:** the shortest and the longest text, a long word in the brand's language, with and without an image, a missing value. Give each field a name and a length limit. Text that doesn't fit stops the export with a message instead of shrinking or spilling over, and a file that still holds a placeholder says "draft" in its name. Where the tool can't check this, write the limits next to the fields.
 4. **Real content, then the second language.** When translating, check that the formatting survived: bold, links and colour runs are often lost when text is replaced.
 5. **Email signature:** fallback fonts, hosted images, how it looks in dark-mode email clients.
 6. **Website or product UI:** design can start as soon as the tokens exist. The web font licence gates publishing, not design. Imagery and icon decisions made here write back into the book.
 7. **Physical surfaces:** print, packaging, signage, merchandise. Ask for proofs; verify colour conversions (CMYK, Pantone) and materials. At levels 1 and 2, draft the message the person sends to the supplier (see `communication-levels.md`), including the request for the supplier's file requirements.
+   **Concept before mockup.** Lay the surface out flat and to scale first: sizes in mm, the real typefaces, the master logo files. Check the mark's size against the object before you look at the layout. Only an approved layout goes onto a photo. Image generators redraw marks, swap typefaces and get proportions wrong: use them for the object and the scene, and place the artwork from the master files on top. A mockup is a picture, never a production file.
 8. **Personal brands:** ask early for the person's own sketches for social surfaces (banner, avatar). They often already know the composition they want, and it changes the concept.
 
 ## Showing work in progress to the client

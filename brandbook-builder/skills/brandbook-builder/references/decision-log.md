@@ -141,7 +141,7 @@ Parallel threads are fine once their foundations are closed. Starting one earlie
 4. **Foundations are frozen while streams run.** Reopening a foundation (say, the colour base) is a cross-stream decision; dependent streams re-read it before continuing.
 5. **No decision lives only in the chat.** Write it, dated, in the stream file in the same session, right after it's made, not at the end. A session can end abruptly.
 6. **Conflicts are decided, never resolved silently.** If two streams' decisions contradict each other, neither wins by default: raise a numbered decision point to the user in the hub.
-7. **Closing a stream:** its workstream row becomes "closed", its chapter in the brandbook is updated, and its decisions feed the book's Record chapter. The stream file stays as the history.
+7. **Closing a stream:** its workstream row becomes "closed", and its chapter in the brandbook is updated with the rules. The decisions themselves stay in the log. The stream file stays as the history.
 
 **One conversation, with subagents.** If the user wants to talk in one place and the environment has subagents, the hub conversation can run the streams itself:
 - The hub delegates one task at a time per stream, with a written brief: the goal, the closed foundations, the files to read, the files it may write, what done looks like.

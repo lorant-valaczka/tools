@@ -11,6 +11,7 @@ Open and look at everything the user shares (files, links, screenshots) before a
 - Never modify originals; work on copies. Prefer master files (vector sources) for extraction, and reuse good existing exports.
 - Keep the originals in `sources/` and put new exports in `exports/` (folder structure in `decision-log.md`), organised by asset, format and colour mode. Don't overwrite existing exports without the user's yes.
 - Stay inside the folder the user named. Don't upload master files to outside services without explicit approval.
+- **Other people's data.** A sample quote, invoice or email often holds a third party's name, address or prices. Take the structure, not the data: don't copy it into the log or the sketches, and mask it if a specimen needs the layout.
 - If a file can't be opened or read (a format your tools can't parse, no access), say so and ask for an export (PDF or SVG). Never claim to have read a file you couldn't. Then list it in the log's inventory table, one row per item, and mark each:
 
 - **Keep**: fixed; the new work builds around it.
@@ -79,7 +80,7 @@ These are the decisions that, when made late, forced rework in past projects. If
 | Imagery, photography and icons in the first version, and where they sit in the book | Scope | Included if a top-three surface needs them |
 | Scope level | Sets the depth of every phase | Essential for a person or sole trader; complete otherwise |
 
-**Scope levels.** *Essential*: minimum brandbook, one round of 2 directions, three applications, short Record. *Complete*: full chapter set, 3 directions, every agreed surface, brand architecture and token pipeline where relevant.
+**Scope levels.** *Essential*: minimum brandbook, one round of 2 directions, three applications. *Complete*: full chapter set, 3 directions, every agreed surface, brand architecture and token pipeline where relevant.
 
 ## 4. Confirm the plan
 

@@ -54,11 +54,11 @@ Use this unless the brand has a reason for another layout (a handbook with a num
 | 8 | Applications | every surface with an image and the rules specific to it |
 | T | Tokens and downloads | grouped downloads (see Downloads and colour modes). When any reader is at level 1 or 2, it opens with a who-gets-which-file table (which file goes to the printer, which to Instagram, which to the web developer) and the ready-to-forward supplier messages |
 | G | Glossary | the terms used in the book, in plain words (from the glossary in `communication-levels.md`); included when any reader is at level 1 or 2 |
-| R | Record | decision history by chapter, parked items, process timeline, version history |
+| R | Versions | one line per version: number, date, what changed for the reader. The decision history stays in the log |
 
-**Why this order:** rules first, reasons last. The chapters move outward from the mark (mark → type → colour → grid → imagery → patterns → motion) because each one derives from the one before. The applications then prove the system, and the Record explains how it got there.
+**Why this order:** rules first, reasons last. The chapters move outward from the mark (mark → type → colour → grid → imagery → patterns → motion) because each one derives from the one before. The applications then prove the system. How it got there is in the decision log, not in the book.
 
-**Minimum (essential scope):** 0, 0.1, 1, 2, 3, 4, 8 (at least three real applications) and T, plus G when any reader is at level 1 or 2. The Record can be a single page.
+**Minimum (essential scope):** 0, 0.1, 1, 2, 3, 4, 8 (at least three real applications) and T, plus G when any reader is at level 1 or 2. The version list can sit at the end of T.
 
 **The contrast matrix:** every foreground colour of the palette against every background colour, with the ratio computed from the actual values and marked against AA normal text (4.5:1), AA large text (3:1) and AAA normal text (7:1). Showing the foreground as a circle on the background swatch reads well. Recompute it whenever a value changes.
 
@@ -79,11 +79,17 @@ If the chapter has an exception, it is named here, and only here.
 
 - A brand label repeated above every title. The wordmark appears once, in the navigation.
 - Decorative navigation icons.
-- Approval badges and status banners ("Published", "Approved", "Draft") in the version readers see.
+- Approval badges and status banners ("Published", "Approved") in the version readers see. The only status mark is the "not final" label (below).
+- **The story of the decisions:** sources, quotes, who decided and when, rejected options, measurements, test notes. They are gathered in the decision log; the book keeps the rule and its short reason.
+- The same information twice. A rule or value stands in one place; everywhere else links to it.
 - Generic filler ("use the brand consistently to build recognition") and instructions that apply to any brand.
 - Technical implementation details, unless they help the reader decide or act.
 - Invented content. A chapter without material is left out, or marked as coming in the next version, never filled with made-up guidance.
 - Placeholder content in specimens ("Aa" in every swatch, lorem ipsum): use the colour's name and real brand text.
+
+**Mark what isn't final, and only that.** An item that is still open gets one short label ("not final") right next to it. The question, the options and who decides stay in the log's open questions. A released book labels its open items or leaves them out.
+
+**Cut before every release.** Read each page as someone with one task: placing the logo, picking a colour, making a post. Whatever doesn't help them goes: into the log if it explains a decision, into the bin if it repeats or fills space. A page the reader has to dig through is a defect, like a wrong value.
 
 ## Downloads and colour modes
 
@@ -110,8 +116,8 @@ If the chapter has an exception, it is named here, and only here.
 - **Accessible:** keyboard navigation, visible focus states, alt text for meaningful images, decorative media kept out of the tab order, reduced-motion preferences respected (animated specimens become static).
 - **Videos**, where used: muted, looping, inline, without native controls, paused when off-screen or when the tab is hidden.
 - It works on a phone: check at about 390 px wide, with no horizontal overflow.
-- Closed pages carry no "draft", "round" or "proposal" wording.
-- Version number and date in the navigation; the changelog in the Record.
+- Closed pages carry no "draft", "round" or "proposal" wording; an item still open carries the "not final" label and nothing else.
+- Version number and date in the navigation; what changed, in Versions.
 - If the user wants a PDF, add a print stylesheet (page breaks per chapter, no interactive-only content) and export from it.
 
 ## Optional modules

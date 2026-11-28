@@ -106,6 +106,8 @@ Each of these comes from a real failure in brand projects and prevents it from h
 
 **Sketch before you build.** Nothing goes into production tools (Figma, final files, a component library) until a direction is chosen. Directions are cheapest as HTML sketches or rough boards. Building directions properly and then rebuilding them is the most common waste in this kind of work.
 
+**A correction is not a redraw.** When the user asks for corrections, change only the parts they named and leave everything they accepted as it is. Save the accepted version first, work on a copy, and show the two side by side at the same size with a list of what changed. If a part can't be fixed without redrawing it, say so and ask before you start.
+
 **The decision log is the truth.** Keep `<brand>-brand-log.md` from the first exchange: brief, inventory, foundations, decisions (date, decision, rejected alternatives, why), parked items, open questions, session log. The brandbook, tokens and design files implement the log. If they disagree, the log wins and the others get fixed. A decision is written down, dated, in the same session it's made; nothing lives only in the chat. Templates and rules: `references/decision-log.md`.
 
 **One source of values.** Every colour, size, spacing and font value comes from one tokens file, and everything else reads from it. After any decision changes, search every file for the old value (colour code, angle, size, title, status). Stale values are the most common defect in finished brandbooks.
