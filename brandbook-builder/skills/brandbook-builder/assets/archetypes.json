@@ -1,0 +1,1078 @@
+{
+ "meta": {
+  "id": "archetype-lens",
+  "version": "1.0.0",
+  "languages": [
+   "hu",
+   "en"
+  ],
+  "model": "Mark & Pearson: 12 brand archetypes, four drives",
+  "source": "Margaret Mark and Carol S. Pearson, The Hero and the Outlaw (McGraw-Hill, 2001). Archetypes after Carl Gustav Jung. All descriptions are original text.",
+  "notes": [
+   "Example brands are names only, as often cited in the literature; no logos (trademarks).",
+   "NeedScope (Kantar) is a different, proprietary model: named only, not reproduced."
+  ],
+  "license": "CC-BY-NC-4.0"
+ },
+ "fieldLabels": {
+  "keyword": {
+   "hu": "Kulcsszó",
+   "en": "Keyword"
+  },
+  "drive": {
+   "hu": "Vágy",
+   "en": "Drive"
+  },
+  "oneLiner": {
+   "hu": "Egy mondatban",
+   "en": "In one sentence"
+  },
+  "motivation": {
+   "hu": "Mit akar",
+   "en": "What it wants"
+  },
+  "fear": {
+   "hu": "Mitől fél",
+   "en": "What it fears"
+  },
+  "voice": {
+   "hu": "Hogyan beszél",
+   "en": "How it speaks"
+  },
+  "sample": {
+   "hu": "Így szólhat",
+   "en": "Sounds like"
+  },
+  "visual": {
+   "hu": "Hogyan néz ki",
+   "en": "How it looks"
+  },
+  "risks": {
+   "hu": "Mire figyelj",
+   "en": "Watch out for"
+  },
+  "examples": {
+   "hu": "Példák (csak név)",
+   "en": "Examples (names only)"
+  },
+  "drift": {
+   "hu": "Mi felé csúszhat el",
+   "en": "Can slide toward"
+  }
+ },
+ "drives": [
+  {
+   "id": "independence",
+   "name": {
+    "hu": "Függetlenség",
+    "en": "Independence"
+   },
+   "summary": {
+    "hu": "A saját útját járni, és megtalálni a jó, teljes életet.",
+    "en": "To follow its own path and find a good, fulfilled life."
+   },
+   "opposite": "connection",
+   "archetypes": [
+    "innocent",
+    "sage",
+    "explorer"
+   ]
+  },
+  {
+   "id": "mastery",
+   "name": {
+    "hu": "Nyomhagyás",
+    "en": "Mastery"
+   },
+   "summary": {
+    "hu": "Változtatni, bizonyítani, nyomot hagyni a világon; ezért kockázatot is vállal.",
+    "en": "To change things, prove itself and leave a mark on the world; it takes risks for that."
+   },
+   "opposite": "stability",
+   "archetypes": [
+    "outlaw",
+    "magician",
+    "hero"
+   ]
+  },
+  {
+   "id": "stability",
+   "name": {
+    "hu": "Stabilitás",
+    "en": "Stability"
+   },
+   "summary": {
+    "hu": "Rendet, biztonságot és kiszámíthatóságot ad a világnak.",
+    "en": "Brings order, safety and predictability to the world."
+   },
+   "opposite": "mastery",
+   "archetypes": [
+    "caregiver",
+    "ruler",
+    "creator"
+   ]
+  },
+  {
+   "id": "connection",
+   "name": {
+    "hu": "Kapcsolódás",
+    "en": "Connection"
+   },
+   "summary": {
+    "hu": "Tartozni valahová; a többiekkel együtt jó. „Senki sem sziget.”",
+    "en": "To belong; life is better with others. \"No one is an island.\""
+   },
+   "opposite": "independence",
+   "archetypes": [
+    "lover",
+    "jester",
+    "everyman"
+   ]
+  }
+ ],
+ "archetypes": [
+  {
+   "id": "innocent",
+   "number": 1,
+   "drive": "independence",
+   "name": {
+    "hu": "Ártatlan",
+    "en": "Innocent"
+   },
+   "keyword": {
+    "hu": "Derű",
+    "en": "Optimism"
+   },
+   "oneLiner": {
+    "hu": "Hisz abban, hogy a jó dolgok egyszerűek, és a világ alapvetően rendben van.",
+    "en": "Believes good things are simple and the world is basically fine."
+   },
+   "motivation": {
+    "hu": "Tisztaságot, egyszerűséget, derűt; hogy jó legyen, és jó legyen vele lenni.",
+    "en": "Purity, simplicity and optimism; to be good and to feel good."
+   },
+   "fear": {
+    "hu": "Hogy hibázik vagy rosszat tesz, és ezért büntetés jár; a bonyolultságtól.",
+    "en": "Doing something wrong and being punished for it; complexity."
+   },
+   "voice": {
+    "hu": "Egyszerűen, őszintén, optimistán. Rövid mondatok, kevés szakszó, nincs irónia.",
+    "en": "Simply, honestly, optimistically. Short sentences, little jargon, no irony."
+   },
+   "sample": {
+    "hu": "„Csak az kerül bele, aminek ott a helye.”",
+    "en": "\"Only what belongs goes in.\""
+   },
+   "visual": {
+    "hu": "Világos, levegős felületek; fehér és halvány színek; természetes fény; tiszta, egyszerű formák, kevés elem.",
+    "en": "Light, airy surfaces; white and soft colours; natural light; clean, simple forms, few elements."
+   },
+   "risks": {
+    "hu": "Naiv, édeskés vagy hiteltelen lesz. Klisék: bárányfelhő, napsugár, virágos rét, gyerekrajz; a „100% természetes” típusú túlígérés.",
+    "en": "Turning naive, sugary or unbelievable. Clichés: fluffy clouds, sunshine, flower meadows, children's drawings; \"100% natural\" overclaims."
+   },
+   "examples": [
+    "Dove",
+    "Coca-Cola",
+    "Innocent Drinks"
+   ],
+   "drift": [
+    {
+     "to": "jester",
+     "text": {
+      "hu": "gyerekes, cukiskodó lesz.",
+      "en": "childish and cutesy."
+     }
+    },
+    {
+     "to": "sage",
+     "text": {
+      "hu": "kioktatja az olvasót arról, mi a tiszta és mi az egészséges.",
+      "en": "lectures the reader on what is pure and healthy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sage",
+   "number": 2,
+   "drive": "independence",
+   "name": {
+    "hu": "Bölcs",
+    "en": "Sage"
+   },
+   "keyword": {
+    "hu": "Megértés",
+    "en": "Understanding"
+   },
+   "oneLiner": {
+    "hu": "Meg akarja érteni a világot, és megosztja, amit tud.",
+    "en": "Wants to understand the world and shares what it knows."
+   },
+   "motivation": {
+    "hu": "Igazságot, tudást, tisztánlátást.",
+    "en": "Truth, knowledge, clarity."
+   },
+   "fear": {
+    "hu": "Hogy becsapják vagy félrevezetik; a tudatlanságtól.",
+    "en": "Being deceived or misled; ignorance."
+   },
+   "voice": {
+    "hu": "Pontosan, nyugodtan, megalapozottan. Tényekkel és forrással; magyaráz, de nem prédikál.",
+    "en": "Precisely, calmly, with grounds. Facts and sources; explains without preaching."
+   },
+   "sample": {
+    "hu": "„Ezt mértük, ezt találtuk, és ezt még nem tudjuk.”",
+    "en": "\"Here's what we measured, what we found, and what we don't know yet.\""
+   },
+   "visual": {
+    "hu": "Rendezett, szöveg- és adatközpontú felületek; visszafogott színek (sötétkék, szürke, papírfehér); jól olvasható, gyakran talpas betű; ábrák, táblázatok.",
+    "en": "Ordered, text- and data-led layouts; restrained colours (dark blue, grey, paper white); highly readable, often serif type; diagrams and tables."
+   },
+   "risks": {
+    "hu": "Rideg, száraz vagy fölényes lesz; túl hosszú a szöveg. Klisék: könyvespolc, bagoly, villanykörte, földgömb.",
+    "en": "Turning cold, dry or condescending; too much text. Clichés: bookshelves, owls, light bulbs, globes."
+   },
+   "examples": [
+    "Google",
+    "Wikipedia",
+    "BBC"
+   ],
+   "drift": [
+    {
+     "to": "ruler",
+     "text": {
+      "hu": "tekintélyelvű lesz: „mi megmondjuk”.",
+      "en": "authoritarian: \"we'll tell you how it is\"."
+     }
+    },
+    {
+     "to": "magician",
+     "text": {
+      "hu": "guru-hang: titokzatos, megfoghatatlan ígéretek.",
+      "en": "guru tone: mysterious, intangible promises."
+     }
+    }
+   ]
+  },
+  {
+   "id": "explorer",
+   "number": 3,
+   "drive": "independence",
+   "name": {
+    "hu": "Felfedező",
+    "en": "Explorer"
+   },
+   "keyword": {
+    "hu": "Szabadság",
+    "en": "Freedom"
+   },
+   "oneLiner": {
+    "hu": "Új utakat keres, és nem szereti, ha bezárják.",
+    "en": "Looks for new paths and hates being fenced in."
+   },
+   "motivation": {
+    "hu": "Szabadságot, saját utat, hiteles élményt; megtalálni önmagát a világban.",
+    "en": "Freedom, its own path, authentic experience; to find itself out in the world."
+   },
+   "fear": {
+    "hu": "A bezártságtól, a megszokástól, a belső ürességtől.",
+    "en": "Being trapped, conformity, inner emptiness."
+   },
+   "voice": {
+    "hu": "Nyitottan, kíváncsian, egyenesen. Igék, mozgás, helyek; kevés jelző.",
+    "en": "Openly, curiously, directly. Verbs, movement, places; few adjectives."
+   },
+   "sample": {
+    "hu": "„A térkép itt véget ér. Mi innen indulunk.”",
+    "en": "\"The map ends here. That's where we start.\""
+   },
+   "visual": {
+    "hu": "Tág terek, horizont, távoli nézőpont; földszínek és természetes anyagok; strapabíró, egyszerű betűk; a használat nyoma (kopás, por).",
+    "en": "Wide spaces, horizons, distant viewpoints; earth tones and natural materials; sturdy, plain type; signs of use (wear, dust)."
+   },
+   "risks": {
+    "hu": "A kaland pózzá válik. Klisék: hegycsúcs naplementében, iránytű, „vár a kaland”; felszerelés, amit senki nem visz ki a városból.",
+    "en": "Adventure becomes a pose. Clichés: mountaintop at sunset, compass, \"adventure awaits\"; gear nobody takes out of town."
+   },
+   "examples": [
+    "The North Face",
+    "Patagonia",
+    "Jeep"
+   ],
+   "drift": [
+    {
+     "to": "outlaw",
+     "text": {
+      "hu": "a szabadságból öncélú szabályszegés lesz („mindenki más unalmas”).",
+      "en": "freedom becomes rule-breaking for its own sake (\"everyone else is boring\")."
+     }
+    },
+    {
+     "to": "hero",
+     "text": {
+      "hu": "a felfedezésből csúcsdöntögetés, teljesítménykényszer lesz.",
+      "en": "exploring becomes record-chasing and pressure to perform."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outlaw",
+   "number": 4,
+   "drive": "mastery",
+   "name": {
+    "hu": "Lázadó",
+    "en": "Outlaw"
+   },
+   "keyword": {
+    "hu": "Forradalom",
+    "en": "Revolution"
+   },
+   "oneLiner": {
+    "hu": "Felrúgja a szabályt, ami nem működik.",
+    "en": "Breaks the rules that don't work."
+   },
+   "motivation": {
+    "hu": "Felforgatni, ami elavult; szabadon dönteni.",
+    "en": "To overturn what is outdated; to decide freely."
+   },
+   "fear": {
+    "hu": "A tehetetlenségtől; attól, hogy jelentéktelen lesz, vagy betagozódik.",
+    "en": "Powerlessness; becoming irrelevant or tamed."
+   },
+   "voice": {
+    "hu": "Nyersen, provokatívan; kimondja, amit mások nem. Nem kér engedélyt.",
+    "en": "Raw and provocative; says what others won't. Doesn't ask permission."
+   },
+   "sample": {
+    "hu": "„Eddig így csinálták. Pont ezért nem így csináljuk.”",
+    "en": "\"That's how it's always been done. Which is exactly why we don't.\""
+   },
+   "visual": {
+    "hu": "Erős kontraszt, sok fekete, egy harsány kiemelőszín; durva textúra, kézzel írt vagy torzított betűk; szabályt szegő elrendezés.",
+    "en": "Hard contrast, lots of black, one loud accent colour; rough textures, hand-made or distorted type; rule-breaking layouts."
+   },
+   "risks": {
+    "hu": "A lázadás jelmez lesz, tartalom nélkül; elidegeníti a többséget. Klisék: koponya, lángok, fekete–piros, graffitibetű.",
+    "en": "Rebellion becomes a costume with nothing behind it; it alienates most people. Clichés: skulls, flames, black and red, graffiti type."
+   },
+   "examples": [
+    "Harley-Davidson",
+    "Diesel",
+    "Virgin"
+   ],
+   "drift": [
+    {
+     "to": "jester",
+     "text": {
+      "hu": "a lázadásból csak poén és stílus marad.",
+      "en": "the rebellion shrinks to jokes and style."
+     }
+    },
+    {
+     "to": "ruler",
+     "text": {
+      "hu": "ha megnő, maga lesz az a rendszer, ami ellen lázadt.",
+      "en": "once big, it becomes the very system it rebelled against."
+     }
+    }
+   ]
+  },
+  {
+   "id": "magician",
+   "number": 5,
+   "drive": "mastery",
+   "name": {
+    "hu": "Varázsló",
+    "en": "Magician"
+   },
+   "keyword": {
+    "hu": "Átalakulás",
+    "en": "Transformation"
+   },
+   "oneLiner": {
+    "hu": "Valóra váltja, ami lehetetlennek tűnt.",
+    "en": "Makes what seemed impossible come true."
+   },
+   "motivation": {
+    "hu": "Átalakítani a dolgokat; megérteni, hogyan működik a világ, és ezzel csodát tenni.",
+    "en": "To transform things; to understand how the world works and use it to make wonders."
+   },
+   "fear": {
+    "hu": "Hogy a dolgok rosszul sülnek el, és a saját hatása visszaüt.",
+    "en": "Things going wrong; its own power backfiring."
+   },
+   "voice": {
+    "hu": "Sejtetően, élményt ígérve. Előtte–utána, „képzeld el”; kevés magyarázat a trükkről.",
+    "en": "Evocatively, promising an experience. Before and after, \"imagine\"; little explanation of the trick."
+   },
+   "sample": {
+    "hu": "„Este még ötlet volt. Reggelre működik.”",
+    "en": "\"Last night it was an idea. By morning it works.\""
+   },
+   "visual": {
+    "hu": "Fény, ragyogás, áttűnések; mély színek (lila, éjkék) vagy irizáló felületek; mozgás; meglepő nézőpont.",
+    "en": "Light, glow and dissolves; deep colours (purple, midnight blue) or iridescent surfaces; motion; surprising viewpoints."
+   },
+   "risks": {
+    "hu": "Túlígér, manipulál, homályos marad. Klisék: csillámpor, varázspálca, lila színátmenet, „varázslatos élmény”.",
+    "en": "Overpromising, manipulating, staying vague. Clichés: sparkles, magic wands, purple gradients, \"a magical experience\"."
+   },
+   "examples": [
+    "Disney",
+    "Dyson",
+    "Tesla"
+   ],
+   "drift": [
+    {
+     "to": "jester",
+     "text": {
+      "hu": "látványos trükk, tartalom nélkül.",
+      "en": "a showy trick with nothing behind it."
+     }
+    },
+    {
+     "to": "innocent",
+     "text": {
+      "hu": "mesés ígéret, ami túl szép ahhoz, hogy igaz legyen.",
+      "en": "a fairy-tale promise too good to be true."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hero",
+   "number": 6,
+   "drive": "mastery",
+   "name": {
+    "hu": "Hős",
+    "en": "Hero"
+   },
+   "keyword": {
+    "hu": "Kiválóság",
+    "en": "Excellence"
+   },
+   "oneLiner": {
+    "hu": "Kiáll, legyőzi a nehézséget, és bizonyít.",
+    "en": "Stands up, overcomes the challenge and proves itself."
+   },
+   "motivation": {
+    "hu": "Megmutatni, mire képes; bátor tettekkel jobbá tenni a világot.",
+    "en": "To prove what it can do; to make the world better through courageous action."
+   },
+   "fear": {
+    "hu": "A gyengeségtől, a sebezhetőségtől, attól, hogy gyávának látszik.",
+    "en": "Weakness, vulnerability, looking like a coward."
+   },
+   "voice": {
+    "hu": "Energikusan, határozottan, cselekvésre hívva. Rövid felszólítások, aktív igék.",
+    "en": "Energetically, decisively, calling to action. Short imperatives, active verbs."
+   },
+   "sample": {
+    "hu": "„Nehéz lesz. Pont ezért csináljuk.”",
+    "en": "\"It'll be hard. That's why we're doing it.\""
+   },
+   "visual": {
+    "hu": "Erős kontraszt, telt színek (piros, fekete, élénk kék); vastag, keskeny vagy dőlt betűk; mozgás, izom, verejték; dinamikus átlók.",
+    "en": "Strong contrast, saturated colours (red, black, vivid blue); bold, condensed or italic type; movement, muscle, sweat; dynamic diagonals."
+   },
+   "risks": {
+    "hu": "Harsány, macsó vagy agresszív lesz; minden a győzelemről szól. Klisék: dobogó, felemelt ököl, célszalag, „Légy a legjobb!”.",
+    "en": "Turning loud, macho or aggressive; everything is about winning. Clichés: podiums, raised fists, finish lines, \"Be the best!\"."
+   },
+   "examples": [
+    "Nike",
+    "Adidas",
+    "Duracell"
+   ],
+   "drift": [
+    {
+     "to": "ruler",
+     "text": {
+      "hu": "arrogáns győztes póz, a gyengébbek lenézése.",
+      "en": "an arrogant winner's pose, looking down on others."
+     }
+    },
+    {
+     "to": "outlaw",
+     "text": {
+      "hu": "ellenséget keres, harcias lesz.",
+      "en": "looks for an enemy and turns combative."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lover",
+   "number": 7,
+   "drive": "connection",
+   "name": {
+    "hu": "Szerető",
+    "en": "Lover"
+   },
+   "keyword": {
+    "hu": "Intimitás",
+    "en": "Intimacy"
+   },
+   "oneLiner": {
+    "hu": "Az érzékek, a szépség és a közelség márkája.",
+    "en": "The brand of the senses, beauty and closeness."
+   },
+   "motivation": {
+    "hu": "Közelséget, élvezetet, szépséget; hogy különlegesnek érezze magát, akit megszólít.",
+    "en": "Closeness, pleasure and beauty; to make the person it speaks to feel special."
+   },
+   "fear": {
+    "hu": "Hogy nem kívánják, nem szeretik; a magánytól.",
+    "en": "Being unwanted or unloved; being alone."
+   },
+   "voice": {
+    "hu": "Lassan, érzékien, személyesen. Érzékszervi szavak (íz, illat, tapintás); kevés, de pontos jelző.",
+    "en": "Slowly, sensually, personally. Sensory words (taste, scent, touch); few but exact adjectives."
+   },
+   "sample": {
+    "hu": "„Lassíts. Ezt nem kell sietni.”",
+    "en": "\"Slow down. This doesn't need rushing.\""
+   },
+   "visual": {
+    "hu": "Közeli képek: bőr, anyag, textúra; mély, meleg színek (bordó, bőrszín, arany) vagy puha pasztellek; elegáns, gyakran kontrasztos talpas betű; sok üres tér.",
+    "en": "Close-ups of skin, fabric and texture; deep warm colours (burgundy, skin tones, gold) or soft pastels; elegant, often high-contrast serif; lots of space."
+   },
+   "risks": {
+    "hu": "Tárgyiasít, kizár, ugyanúgy csillog, mint mindenki más. Klisék: vörös rózsa, szívecske, félhomályos szaténfotó.",
+    "en": "Objectifying, excluding, the same gloss as everyone else. Clichés: red roses, hearts, dim satin shots."
+   },
+   "examples": [
+    "Chanel",
+    "Godiva",
+    "Alfa Romeo"
+   ],
+   "drift": [
+    {
+     "to": "ruler",
+     "text": {
+      "hu": "elitista, kizárólagos luxus.",
+      "en": "elitist, exclusive luxury."
+     }
+    },
+    {
+     "to": "innocent",
+     "text": {
+      "hu": "rózsaszín, romantikus giccs.",
+      "en": "pink, romantic kitsch."
+     }
+    }
+   ]
+  },
+  {
+   "id": "jester",
+   "number": 8,
+   "drive": "connection",
+   "name": {
+    "hu": "Bohóc",
+    "en": "Jester"
+   },
+   "keyword": {
+    "hu": "Élvezet",
+    "en": "Enjoyment"
+   },
+   "oneLiner": {
+    "hu": "Megnevetteti az embereket, és könnyebbé teszi a pillanatot.",
+    "en": "Makes people laugh and lightens the moment."
+   },
+   "motivation": {
+    "hu": "Jól érezni magát a pillanatban, és ebbe másokat is bevonni.",
+    "en": "To enjoy the moment and bring others into it."
+   },
+   "fear": {
+    "hu": "Az unalomtól; attól, hogy unalmasnak tartják.",
+    "en": "Boredom; being seen as boring."
+   },
+   "voice": {
+    "hu": "Játékosan, szellemesen, váratlan fordulatokkal. Szójáték, önirónia; komoly helyzetben tudja, hol a határ.",
+    "en": "Playfully, wittily, with unexpected turns. Wordplay and self-irony; knows where the line is when things get serious."
+   },
+   "sample": {
+    "hu": "„Elolvastad az apróbetűt? Mi sem. Ezért írtuk nagybetűvel.”",
+    "en": "\"Read the small print? Neither did we. So we wrote it big.\""
+   },
+   "visual": {
+    "hu": "Élénk, telített színek, merész párosítások; kerekded, játékos betűk; illusztráció, figura, mozgás; szándékos szabályszegés.",
+    "en": "Bright, saturated colours and bold pairings; rounded, playful type; illustration, characters, motion; deliberate rule-breaking."
+   },
+   "risks": {
+    "hu": "A poén elkopik, vagy rossz pillanatban jön (panasz, hiba, rossz hír); a márkát nem lehet komolyan venni. Klisék: mém, emojiáradat, rajzfilmfigura mindenhol.",
+    "en": "Jokes wear thin or land at the wrong moment (complaints, errors, bad news); the brand stops being taken seriously. Clichés: memes, emoji floods, a cartoon mascot everywhere."
+   },
+   "examples": [
+    "Old Spice",
+    "M&M's",
+    "Discord"
+   ],
+   "drift": [
+    {
+     "to": "outlaw",
+     "text": {
+      "hu": "bántó, provokatív humor.",
+      "en": "hurtful, provocative humour."
+     }
+    },
+    {
+     "to": "innocent",
+     "text": {
+      "hu": "gyerekes, infantilis lesz.",
+      "en": "childish, infantile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "everyman",
+   "number": 9,
+   "drive": "connection",
+   "name": {
+    "hu": "Hétköznapi ember",
+    "en": "Everyman"
+   },
+   "keyword": {
+    "hu": "Összetartozás",
+    "en": "Belonging"
+   },
+   "oneLiner": {
+    "hu": "Olyan, mint te: földközeli, megbízható, nem játssza meg magát.",
+    "en": "Just like you: down to earth, reliable, never putting on airs."
+   },
+   "motivation": {
+    "hu": "Tartozni valahová, egyenrangúként; hogy „közülünk való” legyen.",
+    "en": "To belong, as an equal; to be one of us."
+   },
+   "fear": {
+    "hu": "A kirekesztéstől; attól, hogy kilóg, vagy elitistának tűnik.",
+    "en": "Being left out; standing out or seeming elitist."
+   },
+   "voice": {
+    "hu": "Közvetlenül, hétköznapi szavakkal, szakzsargon és nagy szavak nélkül. Mint egy jó szomszéd.",
+    "en": "Plainly, in everyday words, without jargon or big words. Like a good neighbour."
+   },
+   "sample": {
+    "hu": "„Nem kell hozzá szakértőnek lenni. Megmutatjuk, hogyan megy.”",
+    "en": "\"You don't need to be an expert. We'll show you how.\""
+   },
+   "visual": {
+    "hu": "Valódi emberek valódi helyzetben, nem beállított fotók; meleg, közepes tónusú színek; barátságos, egyszerű talpatlan betű; tiszta, nem csillogó elrendezés.",
+    "en": "Real people in real situations, not staged shots; warm mid-tone colours; friendly, plain sans; clean, unglossy layouts."
+   },
+   "risks": {
+    "hu": "Szürke, jellegtelen lesz, bárkivel összetéveszthető. Klisék: mosolygó csoportkép stockfotóból, „olyanok vagyunk, mint te”, „családias hangulat”.",
+    "en": "Turning bland and interchangeable. Clichés: smiling stock group shots, \"we're just like you\", \"a family feel\"."
+   },
+   "examples": [
+    "IKEA",
+    "Levi's",
+    "Volkswagen"
+   ],
+   "drift": [
+    {
+     "to": "jester",
+     "text": {
+      "hu": "haverkodó, vicceskedő lesz.",
+      "en": "chummy and jokey."
+     }
+    },
+    {
+     "to": "innocent",
+     "text": {
+      "hu": "naiv, „minden szuper” hang.",
+      "en": "a naive, \"everything's great\" tone."
+     }
+    }
+   ]
+  },
+  {
+   "id": "caregiver",
+   "number": 10,
+   "drive": "stability",
+   "name": {
+    "hu": "Gondoskodó",
+    "en": "Caregiver"
+   },
+   "keyword": {
+    "hu": "Szolgálat",
+    "en": "Service"
+   },
+   "oneLiner": {
+    "hu": "Vigyáz másokra, és ott van, amikor szükség van rá.",
+    "en": "Looks after others and is there when needed."
+   },
+   "motivation": {
+    "hu": "Megvédeni és segíteni másokat.",
+    "en": "To protect and help others."
+   },
+   "fear": {
+    "hu": "Az önzéstől és a hálátlanságtól; attól, hogy nem tud segíteni.",
+    "en": "Selfishness and ingratitude; being unable to help."
+   },
+   "voice": {
+    "hu": "Melegen, türelmesen, megnyugtatóan. Gyakorlati részletek: mi történik, mikor, és ki felel érte.",
+    "en": "Warmly, patiently, reassuringly. Practical details: what happens, when, and who is responsible."
+   },
+   "sample": {
+    "hu": "„Nem kell emlékezned rá. Szólunk, mielőtt esedékes.”",
+    "en": "\"You don't have to remember. We'll remind you before it's due.\""
+   },
+   "visual": {
+    "hu": "Puha, meleg színek; lekerekített formák; kezek, gesztusok, emberek együtt; nyugodt, átlátható elrendezés, nagy betűméret.",
+    "en": "Soft, warm colours; rounded forms; hands, gestures, people together; calm, clear layouts, generous type size."
+   },
+   "risks": {
+    "hu": "Anyáskodó, gyámkodó vagy édeskés lesz; a bűntudatra játszik. Klisék: szívet formáló kezek, ölelő karok, „mert törődünk veled”.",
+    "en": "Turning motherly, patronising or sugary; playing on guilt. Clichés: heart-shaped hands, embracing arms, \"because we care\"."
+   },
+   "examples": [
+    "WWF",
+    "Johnson & Johnson",
+    "Volvo"
+   ],
+   "drift": [
+    {
+     "to": "ruler",
+     "text": {
+      "hu": "gyámkodó, kontrolláló: „mi tudjuk, mi a jó neked”.",
+      "en": "patronising and controlling: \"we know what's good for you\"."
+     }
+    },
+    {
+     "to": "innocent",
+     "text": {
+      "hu": "édeskés, giccses.",
+      "en": "sugary kitsch."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ruler",
+   "number": 11,
+   "drive": "stability",
+   "name": {
+    "hu": "Uralkodó",
+    "en": "Ruler"
+   },
+   "keyword": {
+    "hu": "Hatalom",
+    "en": "Power"
+   },
+   "oneLiner": {
+    "hu": "Rendet teremt, irányít, és felelősséget vállal.",
+    "en": "Creates order, leads and takes responsibility."
+   },
+   "motivation": {
+    "hu": "Kontrollt, rendet, stabilitást; vezetni.",
+    "en": "Control, order and stability; to lead."
+   },
+   "fear": {
+    "hu": "A káosztól; attól, hogy elveszíti az irányítást.",
+    "en": "Chaos; losing control."
+   },
+   "voice": {
+    "hu": "Magabiztosan, kimérten, tekintéllyel. Kevés szó, nincs bizonytalankodás, nincs poén.",
+    "en": "Confidently, in measured words, with authority. Few words, no hedging, no jokes."
+   },
+   "sample": {
+    "hu": "„Száz éve ugyanígy készül. Nincs okunk változtatni.”",
+    "en": "\"Made the same way for a hundred years. We see no reason to change.\""
+   },
+   "visual": {
+    "hu": "Mély, sötét színek (sötétkék, fekete, bordó), visszafogott fém- vagy aranykiemeléssel; klasszikus talpas betű, nagybetűs feliratok; szimmetria, szigorú rács, sok üres tér.",
+    "en": "Deep, dark colours (navy, black, burgundy) with restrained metal or gold accents; classic serif, capitals; symmetry, a strict grid, lots of space."
+   },
+   "risks": {
+    "hu": "Rideg, arrogáns, megközelíthetetlen lesz. Klisék: korona, címer, oroszlán, aranyozás mindenhol, „prémium” mindenre.",
+    "en": "Turning cold, arrogant, unapproachable. Clichés: crowns, crests, lions, gold everywhere, \"premium\" on everything."
+   },
+   "examples": [
+    "Rolex",
+    "Mercedes-Benz",
+    "American Express"
+   ],
+   "drift": [
+    {
+     "to": "lover",
+     "text": {
+      "hu": "hivalkodó luxus: arany, márvány, csillogás.",
+      "en": "showy luxury: gold, marble, glitter."
+     }
+    },
+    {
+     "to": "hero",
+     "text": {
+      "hu": "erőfitogtatás, a győztes póza.",
+      "en": "flexing, the winner's pose."
+     }
+    }
+   ]
+  },
+  {
+   "id": "creator",
+   "number": 12,
+   "drive": "stability",
+   "name": {
+    "hu": "Alkotó",
+    "en": "Creator"
+   },
+   "keyword": {
+    "hu": "Innováció",
+    "en": "Innovation"
+   },
+   "oneLiner": {
+    "hu": "Valami újat és maradandót hoz létre.",
+    "en": "Makes something new that lasts."
+   },
+   "motivation": {
+    "hu": "Maradandót alkotni; formát adni egy elképzelésnek.",
+    "en": "To create something of lasting value; to give an idea its form."
+   },
+   "fear": {
+    "hu": "A középszerűségtől: hogy az ötlet vagy a kivitel átlagos.",
+    "en": "Mediocrity, in the idea or in the execution."
+   },
+   "voice": {
+    "hu": "Ötletgazdagon, inspirálóan, a folyamatot is megmutatva. Az eszközökről, az anyagokról és a döntésekről beszél.",
+    "en": "Inventively and inspiringly, showing the process too. Talks about tools, materials and choices."
+   },
+   "sample": {
+    "hu": "„Itt egy üres lap, és itt vannak az eszközök. A többi a tiéd.”",
+    "en": "\"Here's a blank page and the tools. The rest is yours.\""
+   },
+   "visual": {
+    "hu": "Látszik a folyamat (vázlat, rács, anyagminta); jellegzetes, saját betű; egy-két bátor szín vagy szándékosan semleges alap; kidolgozott részletek.",
+    "en": "Visible process (sketches, grids, swatches); distinctive, ownable type; one or two bold colours or a deliberately neutral base; crafted details."
+   },
+   "risks": {
+    "hu": "Perfekcionizmus, öncélúság; minden „innovatív”. Klisék: villanykörte, ecsetvonás, fogaskerék, „kreatív megoldások”.",
+    "en": "Perfectionism and self-indulgence; calling everything \"innovative\". Clichés: light bulbs, brush strokes, cogs, \"creative solutions\"."
+   },
+   "examples": [
+    "LEGO",
+    "Adobe",
+    "Apple"
+   ],
+   "drift": [
+    {
+     "to": "magician",
+     "text": {
+      "hu": "önjelölt zseni, minden „forradalmi”.",
+      "en": "a self-styled genius; everything is \"revolutionary\"."
+     }
+    },
+    {
+     "to": "outlaw",
+     "text": {
+      "hu": "öncélú különcködés, csak magának alkot.",
+      "en": "eccentric for its own sake, creating only for itself."
+     }
+    }
+   ]
+  }
+ ],
+ "voiceCheck": {
+  "ui": {
+   "hu": {
+    "voiceTitle": "Hangpróba",
+    "voiceIntro": "Ugyanaz a helyzet, több hangon: így szólna az elsődleges és a másodlagos, és így ne szóljon a márka.",
+    "voiceNot": "Így ne"
+   },
+   "en": {
+    "voiceTitle": "Voice check",
+    "voiceIntro": "The same moment in different voices: how the primary and the secondary would say it, and how the brand shouldn't.",
+    "voiceNot": "Not like this"
+   }
+  },
+  "situations": [
+   {
+    "id": "late",
+    "name": {
+     "hu": "Csúszunk",
+     "en": "We're running late"
+    },
+    "context": {
+     "hu": "Amit ígértünk, két napot csúszik; csütörtökre lesz kész.",
+     "en": "What we promised is two days late; it'll be ready on Thursday."
+    },
+    "lines": {
+     "innocent": {
+      "hu": "Két napot csúszunk, sajnáljuk. Csütörtökre minden úgy lesz, ahogy lennie kell.",
+      "en": "We're two days behind, and we're sorry. By Thursday everything will be just as it should be."
+     },
+     "sage": {
+      "hu": "Két napot csúszunk, mert az egyik ellenőrzésen hibát találtunk, és kijavítjuk. Csütörtökön kész; addig minden nap szólunk, hol tartunk.",
+      "en": "We're two days behind because a check found an error, and we're fixing it. It's ready on Thursday; until then we'll tell you each day where we are."
+     },
+     "explorer": {
+      "hu": "Kerülőutat kellett tennünk: két nap csúszás, csütörtökön célba érünk.",
+      "en": "We had to take a detour: two days behind, we'll get there on Thursday."
+     },
+     "outlaw": {
+      "hu": "Két napot késünk. Nem keresünk kifogást: a mi hibánk, és csütörtökre rendbe tesszük.",
+      "en": "We're two days late. No excuses: it's on us, and we'll fix it by Thursday."
+     },
+     "magician": {
+      "hu": "Még két nap kell hozzá. Csütörtökön meglátod, miért érte meg várni.",
+      "en": "It needs two more days. On Thursday you'll see why it was worth the wait."
+     },
+     "hero": {
+      "hu": "Két napot csúszunk, de nem állunk meg: csütörtökre meglesz, és ezt tartjuk.",
+      "en": "We're two days behind, but we're not stopping: it'll be done by Thursday, and we'll keep to it."
+     },
+     "lover": {
+      "hu": "Még két nap. Tudjuk, a várakozás nehéz, de ami szép, azt nem kapkodjuk el.",
+      "en": "Two more days. Waiting is hard, we know, but beautiful things aren't rushed."
+     },
+     "jester": {
+      "hu": "Két napot csúszunk. Ezt a kört a határidő nyerte, csütörtökön visszavágunk.",
+      "en": "We're two days late. The deadline won this round; Thursday's the rematch."
+     },
+     "everyman": {
+      "hu": "Bocs, csúszunk két napot. Csütörtökre meglesz; ha addig kérdésed van, írj nyugodtan.",
+      "en": "Sorry, we're two days behind. It'll be ready on Thursday; if you've got questions before then, just write."
+     },
+     "caregiver": {
+      "hu": "Két napot csúszunk, csütörtökre lesz kész. Szólunk, amint elkészült, és ha addig szükséged lenne valamire, hívj, megoldjuk.",
+      "en": "We're two days behind; it'll be ready on Thursday. We'll let you know the moment it's done, and if you need anything before then, call us and we'll sort it out."
+     },
+     "ruler": {
+      "hu": "Két nap a csúszás. Csütörtökön átadjuk.",
+      "en": "We are two days behind. It will be delivered on Thursday."
+     },
+     "creator": {
+      "hu": "Az utolsó részt újracsináltuk, mert nem lett elég jó. Két nap csúszás, csütörtökön kész.",
+      "en": "We remade the last part because it wasn't good enough. Two days behind, ready on Thursday."
+     }
+    }
+   },
+   {
+    "id": "change",
+    "name": {
+     "hu": "Változás jön",
+     "en": "Something's changing"
+    },
+    "context": {
+     "hu": "Jövő hónaptól változnak a feltételeink.",
+     "en": "Our terms change from next month."
+    },
+    "lines": {
+     "innocent": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Egyszerűen leírtuk, mi lesz más, hogy ne érjen meglepetés.",
+      "en": "Our terms change from next month. We've written down simply what will be different, so nothing comes as a surprise."
+     },
+     "sage": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Pontokba szedtük, mi változik, miért, és mit jelent ez neked.",
+      "en": "Our terms change from next month. We've listed what changes, why, and what it means for you."
+     },
+     "explorer": {
+      "hu": "Jövő hónaptól új feltételekkel megyünk tovább. Itt látod, hol fordul az út.",
+      "en": "From next month we're moving on with new terms. Here's where the road turns."
+     },
+     "outlaw": {
+      "hu": "Jövő hónaptól változnak a feltételek. Nem csomagoljuk szépre: itt van, mi lesz más, és miért.",
+      "en": "Our terms change from next month. We won't dress it up: here's what's different, and why."
+     },
+     "magician": {
+      "hu": "Jövő hónaptól megújulnak a feltételeink. Ami neked számít, az marad; a többi könnyebb lesz.",
+      "en": "From next month our terms are renewed. What matters to you stays; the rest gets easier."
+     },
+     "hero": {
+      "hu": "Jövő hónaptól változnak a feltételeink, hogy tovább tudjunk fejlődni. Mutatjuk, mi lesz más, és mit nyersz vele.",
+      "en": "Our terms change from next month, so we can keep raising the bar. Here's what's different, and what you gain."
+     },
+     "lover": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Szerettük volna, ha tőlünk hallod először, nem az apróbetűből.",
+      "en": "Our terms change from next month. We wanted you to hear it from us first, not from the small print."
+     },
+     "jester": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Tudjuk, ezt senki sem olvassa el, ezért rövidre írtuk, és még poén is van benne.",
+      "en": "Our terms change from next month. We know nobody reads these, so we kept it short, and there's even a joke in it."
+     },
+     "everyman": {
+      "hu": "Jövő hónaptól változik pár dolog a feltételekben. Érthetően leírtuk; ha valami nem világos, kérdezz bátran.",
+      "en": "A few things in our terms change from next month. We've put it in plain words; if anything's unclear, just ask."
+     },
+     "caregiver": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Megnéztük, mit jelent ez neked, és ha bármi gondot okoz, keress minket, együtt megoldjuk.",
+      "en": "Our terms change from next month. We've looked at what it means for you, and if anything causes trouble, get in touch and we'll work it out together."
+     },
+     "ruler": {
+      "hu": "Feltételeink jövő hónaptól változnak. A részleteket mellékeltük.",
+      "en": "Our terms change from next month. The details are attached."
+     },
+     "creator": {
+      "hu": "Jövő hónaptól változnak a feltételeink. Megmutatjuk, min dolgoztunk, és melyik döntés miért született.",
+      "en": "Our terms change from next month. Here's what we worked on, and why each decision was made."
+     }
+    }
+   },
+   {
+    "id": "welcome",
+    "name": {
+     "hu": "Új ügyfél",
+     "en": "A new customer"
+    },
+    "context": {
+     "hu": "Valaki először választott minket; üdvözöljük.",
+     "en": "Someone has chosen us for the first time; we welcome them."
+    },
+    "lines": {
+     "innocent": {
+      "hu": "Örülünk, hogy itt vagy! Minden egyszerű lesz, ígérjük.",
+      "en": "We're glad you're here! Everything will be simple, we promise."
+     },
+     "sage": {
+      "hu": "Üdv nálunk. Összeszedtük, mit érdemes tudnod az elején, és hol találsz választ, ha kérdésed van.",
+      "en": "Welcome. We've gathered what's worth knowing at the start, and where to find answers if you have questions."
+     },
+     "explorer": {
+      "hu": "Üdv a fedélzeten! Innen bárhová eljuthatsz, mi csak az első lépést mutatjuk meg.",
+      "en": "Welcome aboard! From here you can go anywhere; we'll just show you the first step."
+     },
+     "outlaw": {
+      "hu": "Üdv. Mostantól te is másképp csinálod.",
+      "en": "Welcome. From now on, you do it differently too."
+     },
+     "magician": {
+      "hu": "Üdv! Az első lépés megvan. Figyeld, mi változik ezután.",
+      "en": "Welcome! The first step is done. Watch what changes from here."
+     },
+     "hero": {
+      "hu": "Üdv a csapatban! Az első lépést megtetted, a többit együtt csináljuk végig.",
+      "en": "Welcome to the team! You've taken the first step; we'll see the rest through together."
+     },
+     "lover": {
+      "hu": "Örülünk, hogy minket választottál. Szánj rá időt, élvezd ki.",
+      "en": "We're glad you chose us. Take your time, and enjoy it."
+     },
+     "jester": {
+      "hu": "Üdv! Hivatalosan is közénk tartozol. Nyugi, a beavatás nem fáj.",
+      "en": "Welcome! You're officially one of us. Relax, the initiation doesn't hurt."
+     },
+     "everyman": {
+      "hu": "Szia, örülünk, hogy itt vagy! Ha bármi kell, csak szólj.",
+      "en": "Hi, good to have you here! If you need anything, just say."
+     },
+     "caregiver": {
+      "hu": "Köszönjük, hogy minket választottál. Figyelünk rá, hogy minden rendben menjen; ha kérdésed van, mindig elérsz minket.",
+      "en": "Thank you for choosing us. We'll make sure everything goes smoothly; if you have a question, you can always reach us."
+     },
+     "ruler": {
+      "hu": "Üdvözöljük. Jó kezekben van.",
+      "en": "Welcome. You are in good hands."
+     },
+     "creator": {
+      "hu": "Üdv! Itt vannak az eszközök, és itt van, hogyan használjuk őket. Kíváncsiak vagyunk, mit hozol ki belőlük.",
+      "en": "Welcome! Here are the tools, and here's how we use them. We can't wait to see what you make with them."
+     }
+    }
+   }
+  ]
+ }
+}

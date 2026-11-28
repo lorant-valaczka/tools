@@ -20,8 +20,10 @@ Every area below follows the same pattern: **what to decide**, **principles** th
 - 2–3 directions (2 at essential scope). Each is argued from the Define sheet: which attribute or which side of the core tension it pushes.
 - Each direction is a quick sketch, a style tile rather than a system: a mark sketch or wordmark idea, a type pairing, a palette with roles, one layout principle, and an imagery sample if imagery matters.
 - Show every direction on the **same fixed test set** with the same content (see `applications.md`), so the comparison is like for like and nobody chooses a direction because it got the nicest example.
+- **The user's own direction may join the test set even if it conflicts with the Define.** Name the conflict as a risk on the direction's page and as an open item in the log. The Define is rewritten only after that direction is chosen, as a dated decision.
 - Cheapest medium: HTML pages or rough boards. No production files yet.
 - **Gate:** one direction chosen, plus an explicit list of what carries over from the others.
+- **If the user calls the chosen direction a draft and goes through it element by element** (mark, then type, then colour), that is Build out at their pace. Mark the carry-over list and the style tile "draft", open the chapters one at a time in the order of work, and close each with its checklist. What hasn't been opened stays a draft and is not a foundation.
 
 ## Build out: order of work
 
@@ -51,6 +53,7 @@ Check where it must appear: an app icon, favicon or avatar needs a compact form.
 
 **Principles:**
 - Judge it in context and at small size. A mark that only works at 400 px fails. To check, render it in an HTML page (or the design tool) at 16, 32 and 48 px and at the intended print minimum, on light and dark backgrounds, and look at the result before writing any size rule. Geometry alone (stroke width ÷ size) is a first estimate, not the check.
+- **Tuning page** (a playground), when the user and Claude each have a form, or when taste decides between close values: both forms side by side at the same size, large and at 16, 32 and 48 px, with controls for the few parameters that matter (stroke, angle, gap, corner). The user's form stays untouched as the reference. The values they settle on go into the log; the page itself decides nothing.
 - **Small-size cut:** a separate simplified version with a size threshold, used below the size where detail breaks down.
 - **Usage rules:** clear space as a share of the mark (for example its cap height), minimum size in px and mm, colour versions (full colour, one colour, reversed), a misuse list (stretching, rotation, recolouring outside the palette, insufficient contrast, drop shadows, outlines, gradients, crowding the clear space), shown with the real artwork, and allowed motion.
 - **A wordmark is drawn, not typed.** Start from a typeface, convert to outlines, then adjust spacing, joins and details so it no longer depends on a font file. Make two masters if needed (display and small). Never retype it. If a typed placeholder is kept in a design file for alignment, hide it.

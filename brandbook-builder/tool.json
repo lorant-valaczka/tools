@@ -9,8 +9,8 @@
     "description": "Először megkérdezi, mi van már meg, aztán a nulláról épít, kiegészít egy félkész arculatot, vagy dokumentál, frissít, illetve termékre alkalmaz egy meglévő brandet. A végén brandbook, design tokenek és döntési napló."
   },
   "works_in": ["Claude app", "Claude Code"],
-  "version": "1.5.0",
-  "release_tag": "brandbook-builder-v1.5.0",
+  "version": "1.6.0",
+  "release_tag": "brandbook-builder-v1.6.0",
   "downloads": {
     "skill": "brandbook-builder.skill",
     "zip": "brandbook-builder.zip"

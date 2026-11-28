@@ -42,6 +42,7 @@ It starts by asking what you already have. Then it builds the brand from scratch
 - **Adapts to you.** It sets one of three levels: newcomer, familiar, or professional. A bakery owner gets plain language, decisions framed as outcomes, and ready-to-forward messages for the printer. A designer gets trade terms and specs.
 - **Works across sessions and in parallel.** A hub log plus one file per workstream (typography, iconography, imagery…), one writer per file, cross-stream changes approved before they apply. Every session ends with a starter message for the next one, so nothing depends on chat history.
 - **Typography golden rules, by Lóránt.** A tested text system: four body levels with regular and strong styles, line-height and tracking ratios for display sizes, a mobile rule, and text colour tiers with contrast targets.
+- **An optional archetype lens.** In Discover, Claude recommends the [archetype lens](https://valaczka.com/tools/archetype-lens), a short browser tool that helps you place the brand among 12 characters; you can skip it, or leave archetypes out entirely.
 - **Honest deliverables.** No invented facts, no placeholder buttons, no RGB files labelled CMYK, no generated tints passed off as brand colours.
 - **Works with or without Figma.**
 
@@ -49,7 +50,7 @@ It starts by asking what you already have. Then it builds the brand from scratch
 
 | Where | How |
 |---|---|
-| **Claude app** (web, desktop, mobile) | Download [`brandbook-builder.skill`](../../../releases/download/brandbook-builder-v1.5.0/brandbook-builder.skill) and upload it under Settings, in the Skills section. Code execution and file creation must be turned on. |
+| **Claude app** (web, desktop, mobile) | Download [`brandbook-builder.skill`](../../../releases/download/brandbook-builder-v1.6.0/brandbook-builder.skill) and upload it under Settings, in the Skills section. Code execution and file creation must be turned on. |
 | **Claude Code** | Run `claude plugin marketplace add lorant-valaczka/tools`, then `claude plugin install brandbook-builder@tools-by-valaczka`. Or copy `skills/brandbook-builder` into `~/.claude/skills/` for all your projects, or into a project's `.claude/skills/` for one. |
 | **Claude API / Agent SDK** | Use the `skills/brandbook-builder` folder as a skill. |
 | **Other tools** | The skill uses the open [Agent Skills](https://agentskills.io) format, so other tools that support it may load it. It's written for Claude and tested only with Claude. |
@@ -79,11 +80,14 @@ The first reply is a heads-up about the length of the process and two questions:
 skills/brandbook-builder/
 ├─ SKILL.md                         the process: paths, phases, gates, working rules
 ├─ LICENSE.txt                      licence notice (full terms in LICENSE at the root)
+├─ assets/
+│  └─ archetypes.json               data for the archetype lens, in English and Hungarian
 └─ references/
    ├─ intake.md                     materials, paths, brief questions, defaults
    ├─ communication-levels.md       the three levels, plain-language examples, glossary
    ├─ decision-log.md               hub and workstream templates, parallel work, session handoff
    ├─ strategy.md                   discover, define, voice, naming
+   ├─ archetypes.md                 the optional archetype lens: recommending it, reading its result
    ├─ identity.md                   mark, typography, colour, grid, imagery, patterns, motion
    ├─ typography-system.md          typography golden rules, by Lóránt
    ├─ existing-brand.md             completing, documenting, refreshing, applying to a design system

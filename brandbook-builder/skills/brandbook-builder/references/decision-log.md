@@ -7,6 +7,7 @@ A brand process outlives any single conversation. It runs over many sessions, so
 - The hub: the brand log
 - Workstream files
 - Running workstreams in parallel
+- Restarting a running project
 - Session handoff
 - Where the files live
 
@@ -25,6 +26,12 @@ A brand process outlives any single conversation. It runs over many sessions, so
 
 **Keep it as small as the project.** An essential-scope project with one thread of work needs only the hub and the tokens. Workstream files appear when the work splits. At level 1, the user doesn't need to understand this structure: Claude keeps it and hands them a starter message for the next session.
 
+**When code follows the brand** (a website, an app), split the folder in two:
+- **The repository** (versioned, handed over): `tokens/`, `exports/`, `brandbook/`, later the website code.
+- **The work folder** (private): the log, `log/`, `sources/`, `sketches/`, screenshots. The log quotes the client; it doesn't belong in a repository others will read.
+
+Each file lives in one of the two, never in both. The hub names both paths.
+
 ## The hub: the brand log
 
 `<brand>-brand-log.md` is the source of truth. The brandbook, the tokens and the design files implement it; if they disagree, the log wins and the others get fixed.
@@ -35,6 +42,8 @@ Last updated: <date> · by: <workstream or "hub">
 
 ## Brief
 Path: A / B / C · Scope: essential / complete · Brandbook: format, language, readers
+Status: draft / confirmed <date>
+Who approves: per gate, the person and how the question reaches them (needed when the decision maker is not in the conversation)
 Conversation level: 1 / 2 / 3 (inferred from: …) · Reader levels: e.g. owner 1, printer 3
 Who or what: … · Offer: … · Audience: …
 Surfaces, in priority order: …
@@ -43,7 +52,10 @@ Constraints: fixed elements, deadline, licence budget, languages …
 Defaults used without asking: … (listed so they can be challenged)
 
 ## Inventory (Path B and C)
-| Item | Source | Keep / Evolve / Replace | Notes (quality, licence, consistency) |
+| Item | Source | Keep / Evolve / Replace / Reference | Notes (quality, licence, consistency) |
+
+## Schedule (only when there is a hard deadline)
+| Date | Milestone or freeze date | Foundations it needs closed | Status |
 
 ## Foundations
 The shared, closed decisions every workstream builds on, each with the date it was closed:
@@ -127,6 +139,19 @@ Parallel threads are fine once their foundations are closed. Starting one earlie
 5. **No decision lives only in the chat.** Write it, dated, in the stream file in the same session, right after it's made, not at the end. A session can end abruptly.
 6. **Conflicts are decided, never resolved silently.** If two streams' decisions contradict each other, neither wins by default: raise a numbered decision point to the user in the hub.
 7. **Closing a stream:** its workstream row becomes "closed", its chapter in the brandbook is updated, and its decisions feed the book's Record chapter. The stream file stays as the history.
+
+**One conversation, with subagents.** If the user wants to talk in one place and the environment has subagents, the hub conversation can run the streams itself:
+- The hub delegates one task at a time per stream, with a written brief: the goal, the closed foundations, the files to read, the files it may write, what done looks like.
+- The subagent writes only its output (sketches, specimens, measurements) and reports back. It makes no decision and doesn't write the logs.
+- The hub checks the output, brings the decisions to the user, and is the only writer of the hub and of every stream file. This replaces rule 1's one session per stream; the other rules stand.
+
+## Restarting a running project
+
+When a running project goes back to Discover or Define (a brand splits in two, the client's feedback changes the premise):
+1. Move the earlier round, unchanged, into `round-1/` and start a new hub that links to it. The old log is background, not authority.
+2. Re-mark the inventory. Anything from the earlier round that isn't Keep, Evolve or Replace is **Reference**.
+3. List the brief defaults carried over without confirmation under "Defaults used without asking".
+4. Say which path each part now follows, and get a yes, as at intake.
 
 ## Session handoff
 

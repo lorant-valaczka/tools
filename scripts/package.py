@@ -94,6 +94,9 @@ def package(tool):
         ok = fail("no skills/<name>/SKILL.md")
     for s in skills:
         ok = check_skill(s) and ok
+        m = re.search(r"^Version (\d+\.\d+\.\d+)\.", (s / "SKILL.md").read_text(encoding="utf-8"), re.M)
+        if not m or m.group(1) != plugin.get("version"):
+            ok = fail(f"{s.name}: SKILL.md version line missing or != plugin.json {plugin.get('version')}")
     if not ok:
         return False
 

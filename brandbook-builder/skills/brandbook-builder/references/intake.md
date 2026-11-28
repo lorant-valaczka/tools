@@ -16,6 +16,7 @@ Open and look at everything the user shares (files, links, screenshots) before a
 - **Keep**: fixed; the new work builds around it.
 - **Evolve**: stays recognisable, but may be refined.
 - **Replace**: will be redesigned.
+- **Reference**: a good example that binds nothing, for example from an earlier round of the same project.
 
 Ask the user about anything you can't judge from the material itself: emotional attachment, legal status, what customers recognise, what was paid for.
 
@@ -28,8 +29,12 @@ Be honest about quality, but don't fix anything yet. Flag it in the notes column
 | Fonts | Names, licences per surface (desktop, web, app, email, social), coverage of the target languages |
 | Old guidelines | Date; how much of them is actually followed |
 | Live surfaces | Website, social, print, packaging: what is consistent, what has drifted |
+| Social and map profiles | Ask for, or look up, every public profile (Facebook, Instagram, TikTok, LinkedIn, Google Business Profile, review sites). Record the name used, the offer, the contact details and the last activity |
 | Strategy documents | Positioning, audience, values: still true? |
 | Photos and illustrations | Ownership or licence, quality, consistency of style |
+| Technical access (when a website or email is in scope) | Domain registrar, DNS, hosting, email on the domain, CMS, analytics: who holds each account, and can they act before the go-live date? Record the holder, never a password |
+
+**Compare before Define.** Put the names, offers and contact details from the website, the profiles and the brief side by side in the log. A second business line or a different name is a question for the user now; found after the mark is closed, it reopens Define.
 
 **Estimate the conversation level at the same time** (`communication-levels.md`): from the first message, the person's role and what they sent. Photos of a shop sign and "I need a logo and stuff" point to level 1; an old style guide PDF and a Canva brand kit to level 2; layered source files and trade terms to level 3. Record it in the brief.
 
@@ -51,8 +56,10 @@ After the inventory, send one message with the questions that are still open, us
 2. **Surfaces and priority:** where it must work first (website, social, packaging, signage, app or product UI, print, decks, CV, menu…). The top three shape most decisions.
 3. **Constraints:** fixed elements, deadline, budget for fonts and photography, the languages it must work in.
 4. **Tools:** what the user and the future brandbook readers work in. Figma is optional; HTML works for everyone.
+   **Check rendering now, not at the first mark:** can this environment open a page, capture it at a given size and export a PDF? The small-size check, the contrast checks and the book need it. If it can't, ask before installing anything, or agree on the fallback: the user opens the page, sends screenshots and prints the PDF from the browser.
 5. **The brandbook:** who will use it (the user alone, a marketing team, designers, external agencies, suppliers such as a printer), in which format and language. This also sets the reader levels: a book read by the owner and the printer needs plain rules and technical values side by side.
 6. **Feel** (optional but valuable): three words the brand should feel like; one to three brands they admire or dislike, and why.
+7. **Who knows the facts:** is the brand's owner the person in this conversation? If not: can the owner be asked directly, who passes questions on, and is the project a surprise? If it has to stay a surprise, keep the owner's questions in one list, mark the items only the owner can set up (domain, booking, Google Business Profile, accounts), and name in the plan the gate by which the owner must be told: the first one that depends on a fact only the owner has.
 
 ### Decide early: ask if relevant, otherwise default and mark it
 
@@ -79,9 +86,10 @@ These are the decisions that, when made late, forced rework in past projects. If
 One message, short, at the user's level (at levels 1 and 2, describe the steps in plain words rather than naming paths and phases):
 - the path (and which parts follow which path, if mixed),
 - the phases with their gates, in a line each,
+- **the schedule, counted back from any hard deadline.** When a surface goes to production before the book is finished (packaging that goes to print weeks ahead of the book), name the **freeze date**: the day the foundations that surface needs are closed. It leaves time for proofs. After it, changing one of those foundations is a decision with a cost, and the book follows the frozen values,
 - what the user will be asked to decide at each gate,
 - the deliverables (the brandbook in the agreed format, tokens, logo files, templates, the log),
 - **how long it will take**: a rough number of working sessions, and a plain reminder that the process uses a lot of usage overall. As a rough guide, essential scope takes about 5–8 sessions and complete scope 10–20, more with many surfaces, several rounds or a design tool in the loop. If that's more than the user wants to invest, offer the essential scope or a smaller first version.
 - how the work continues between sessions: the files keep it, and at the end of each session they'll get a short message to start the next one (`decision-log.md`).
 
-Wait for a yes. Then create the log from the hub template in `decision-log.md`, write the brief into it, and start Discover (`strategy.md`).
+Wait for a yes. The log already exists: it starts as a draft in the first exchange (hub template in `decision-log.md`), so nothing lives only in the chat. On the yes, set the brief to confirmed with the date, and start Discover (`strategy.md`).
