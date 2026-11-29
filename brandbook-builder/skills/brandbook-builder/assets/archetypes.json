@@ -7,9 +7,9 @@
    "en"
   ],
   "model": "Mark & Pearson: 12 brand archetypes, four drives",
-  "source": "Margaret Mark and Carol S. Pearson, The Hero and the Outlaw (McGraw-Hill, 2001). Archetypes after Carl Gustav Jung. All descriptions are original text.",
+  "source": "Margaret Mark and Carol S. Pearson, The Hero and the Outlaw (McGraw-Hill, 2001). Archetypes after Carl Gustav Jung. Descriptions are written in our own words, based on the model; the authors and publisher were not involved.",
   "notes": [
-   "Example brands are names only, as often cited in the literature; no logos (trademarks).",
+   "Example brands are our own readings, names only; the brands were not involved. No logos (trademarks).",
    "NeedScope (Kantar) is a different, proprietary model: named only, not reproduced."
   ],
   "license": "CC-BY-NC-4.0"
@@ -85,8 +85,8 @@
     "en": "Mastery"
    },
    "summary": {
-    "hu": "Változtatni, bizonyítani, nyomot hagyni a világon; ezért kockázatot is vállal.",
-    "en": "To change things, prove itself and leave a mark on the world; it takes risks for that."
+    "hu": "Változtatni azon, ami van, és ezért kockáztatni is.",
+    "en": "To change how things are, and take risks for it."
    },
    "opposite": "stability",
    "archetypes": [
@@ -119,8 +119,8 @@
     "en": "Connection"
    },
    "summary": {
-    "hu": "Tartozni valahová; a többiekkel együtt jó. „Senki sem sziget.”",
-    "en": "To belong; life is better with others. \"No one is an island.\""
+    "hu": "Tartozni valakikhez; a többiekkel együtt jó.",
+    "en": "To be part of something; life is better with others."
    },
    "opposite": "independence",
    "archetypes": [
@@ -148,12 +148,12 @@
     "en": "Believes good things are simple and the world is basically fine."
    },
    "motivation": {
-    "hu": "Tisztaságot, egyszerűséget, derűt; hogy jó legyen, és jó legyen vele lenni.",
-    "en": "Purity, simplicity and optimism; to be good and to feel good."
+    "hu": "Hogy könnyű legyen jól dönteni, és utána jól is érezze magát az ember.",
+    "en": "To make the good choice an easy one, and one that feels good afterwards."
    },
    "fear": {
-    "hu": "Hogy hibázik vagy rosszat tesz, és ezért büntetés jár; a bonyolultságtól.",
-    "en": "Doing something wrong and being punished for it; complexity."
+    "hu": "Hogy csalódást okoz annak, aki megbízott benne.",
+    "en": "Letting down someone who trusted it."
    },
    "voice": {
     "hu": "Egyszerűen, őszintén, optimistán. Rövid mondatok, kevés szakszó, nincs irónia.",
@@ -210,12 +210,12 @@
     "en": "Wants to understand the world and shares what it knows."
    },
    "motivation": {
-    "hu": "Igazságot, tudást, tisztánlátást.",
-    "en": "Truth, knowledge, clarity."
+    "hu": "Utánajárni, mi igaz, és érthetően továbbadni.",
+    "en": "To find out what is true and explain it clearly."
    },
    "fear": {
-    "hu": "Hogy becsapják vagy félrevezetik; a tudatlanságtól.",
-    "en": "Being deceived or misled; ignorance."
+    "hu": "Hogy téves dolgot ad tovább igazként.",
+    "en": "Passing on something false as true."
    },
    "voice": {
     "hu": "Pontosan, nyugodtan, megalapozottan. Tényekkel és forrással; magyaráz, de nem prédikál.",
@@ -272,12 +272,12 @@
     "en": "Looks for new paths and hates being fenced in."
    },
    "motivation": {
-    "hu": "Szabadságot, saját utat, hiteles élményt; megtalálni önmagát a világban.",
-    "en": "Freedom, its own path, authentic experience; to find itself out in the world."
+    "hu": "Elindulni, kipróbálni, és a saját szemével látni.",
+    "en": "To set out, try things and see for itself."
    },
    "fear": {
-    "hu": "A bezártságtól, a megszokástól, a belső ürességtől.",
-    "en": "Being trapped, conformity, inner emptiness."
+    "hu": "Hogy minden napja egyforma lesz.",
+    "en": "Every day becoming the same."
    },
    "voice": {
     "hu": "Nyitottan, kíváncsian, egyenesen. Igék, mozgás, helyek; kevés jelző.",
@@ -334,12 +334,12 @@
     "en": "Breaks the rules that don't work."
    },
    "motivation": {
-    "hu": "Felforgatni, ami elavult; szabadon dönteni.",
-    "en": "To overturn what is outdated; to decide freely."
+    "hu": "Megmutatni, hogy a bevett szabály nélkül is megy, sőt jobban.",
+    "en": "To show that things work without the usual rule, and work better."
    },
    "fear": {
-    "hu": "A tehetetlenségtől; attól, hogy jelentéktelen lesz, vagy betagozódik.",
-    "en": "Powerlessness; becoming irrelevant or tamed."
+    "hu": "Hogy egyszer ő is azt mondja: „ezt így szokás”.",
+    "en": "Hearing itself say \"that's how it's done.\""
    },
    "voice": {
     "hu": "Nyersen, provokatívan; kimondja, amit mások nem. Nem kér engedélyt.",
@@ -396,12 +396,12 @@
     "en": "Makes what seemed impossible come true."
    },
    "motivation": {
-    "hu": "Átalakítani a dolgokat; megérteni, hogyan működik a világ, és ezzel csodát tenni.",
-    "en": "To transform things; to understand how the world works and use it to make wonders."
+    "hu": "Megmutatni, hogy ami lehetetlennek látszott, mégis megy.",
+    "en": "To show that what looked impossible can be done."
    },
    "fear": {
-    "hu": "Hogy a dolgok rosszul sülnek el, és a saját hatása visszaüt.",
-    "en": "Things going wrong; its own power backfiring."
+    "hu": "Hogy elmarad a hatás, vagy nem az jön, amit ígért.",
+    "en": "The effect failing, or not being the one it promised."
    },
    "voice": {
     "hu": "Sejtetően, élményt ígérve. Előtte–utána, „képzeld el”; kevés magyarázat a trükkről.",
@@ -458,12 +458,12 @@
     "en": "Stands up, overcomes the challenge and proves itself."
    },
    "motivation": {
-    "hu": "Megmutatni, mire képes; bátor tettekkel jobbá tenni a világot.",
-    "en": "To prove what it can do; to make the world better through courageous action."
+    "hu": "Elvégezni a nehezét, és másnak is erőt adni hozzá.",
+    "en": "To do the hard part and give others the strength for theirs."
    },
    "fear": {
-    "hu": "A gyengeségtől, a sebezhetőségtől, attól, hogy gyávának látszik.",
-    "en": "Weakness, vulnerability, looking like a coward."
+    "hu": "Hogy a döntő pillanatban hátralép.",
+    "en": "Stepping back at the decisive moment."
    },
    "voice": {
     "hu": "Energikusan, határozottan, cselekvésre hívva. Rövid felszólítások, aktív igék.",
@@ -520,12 +520,12 @@
     "en": "The brand of the senses, beauty and closeness."
    },
    "motivation": {
-    "hu": "Közelséget, élvezetet, szépséget; hogy különlegesnek érezze magát, akit megszólít.",
-    "en": "Closeness, pleasure and beauty; to make the person it speaks to feel special."
+    "hu": "Hogy aki vele van, figyelmet és örömet kapjon.",
+    "en": "To give whoever is with it attention and delight."
    },
    "fear": {
-    "hu": "Hogy nem kívánják, nem szeretik; a magánytól.",
-    "en": "Being unwanted or unloved; being alone."
+    "hu": "Hogy közömbösen mennek el mellette.",
+    "en": "People passing by without feeling anything."
    },
    "voice": {
     "hu": "Lassan, érzékien, személyesen. Érzékszervi szavak (íz, illat, tapintás); kevés, de pontos jelző.",
@@ -582,12 +582,12 @@
     "en": "Makes people laugh and lightens the moment."
    },
    "motivation": {
-    "hu": "Jól érezni magát a pillanatban, és ebbe másokat is bevonni.",
-    "en": "To enjoy the moment and bring others into it."
+    "hu": "Megnevettetni az embereket, és oldani a feszültséget.",
+    "en": "To make people laugh and take the tension out of things."
    },
    "fear": {
-    "hu": "Az unalomtól; attól, hogy unalmasnak tartják.",
-    "en": "Boredom; being seen as boring."
+    "hu": "Hogy csend lesz a poén után.",
+    "en": "Silence after the joke."
    },
    "voice": {
     "hu": "Játékosan, szellemesen, váratlan fordulatokkal. Szójáték, önirónia; komoly helyzetben tudja, hol a határ.",
@@ -644,12 +644,12 @@
     "en": "Just like you: down to earth, reliable, never putting on airs."
    },
    "motivation": {
-    "hu": "Tartozni valahová, egyenrangúként; hogy „közülünk való” legyen.",
-    "en": "To belong, as an equal; to be one of us."
+    "hu": "Hogy bárki otthon érezze magát nála, magyarázkodás nélkül.",
+    "en": "To make anyone feel at home, with nothing to explain."
    },
    "fear": {
-    "hu": "A kirekesztéstől; attól, hogy kilóg, vagy elitistának tűnik.",
-    "en": "Being left out; standing out or seeming elitist."
+    "hu": "Hogy valaki azt érzi: „ez nem nekem való”.",
+    "en": "Someone feeling \"this isn't for people like me.\""
    },
    "voice": {
     "hu": "Közvetlenül, hétköznapi szavakkal, szakzsargon és nagy szavak nélkül. Mint egy jó szomszéd.",
@@ -706,12 +706,12 @@
     "en": "Looks after others and is there when needed."
    },
    "motivation": {
-    "hu": "Megvédeni és segíteni másokat.",
-    "en": "To protect and help others."
+    "hu": "Észrevenni, kinek mire van szüksége, és ott lenni, amikor kell.",
+    "en": "To notice what someone needs and be there in time."
    },
    "fear": {
-    "hu": "Az önzéstől és a hálátlanságtól; attól, hogy nem tud segíteni.",
-    "en": "Selfishness and ingratitude; being unable to help."
+    "hu": "Hogy valaki bajban marad, mert ő nem figyelt.",
+    "en": "Someone left in trouble because it wasn't paying attention."
    },
    "voice": {
     "hu": "Melegen, türelmesen, megnyugtatóan. Gyakorlati részletek: mi történik, mikor, és ki felel érte.",
@@ -768,12 +768,12 @@
     "en": "Creates order, leads and takes responsibility."
    },
    "motivation": {
-    "hu": "Kontrollt, rendet, stabilitást; vezetni.",
-    "en": "Control, order and stability; to lead."
+    "hu": "Hogy minden a helyén legyen, és számítani lehessen rá.",
+    "en": "To have everything in its place and be someone to count on."
    },
    "fear": {
-    "hu": "A káosztól; attól, hogy elveszíti az irányítást.",
-    "en": "Chaos; losing control."
+    "hu": "Hogy kicsúszik a kezéből, amiért felel.",
+    "en": "Losing its grip on what it answers for."
    },
    "voice": {
     "hu": "Magabiztosan, kimérten, tekintéllyel. Kevés szó, nincs bizonytalankodás, nincs poén.",
@@ -830,12 +830,12 @@
     "en": "Makes something new that lasts."
    },
    "motivation": {
-    "hu": "Maradandót alkotni; formát adni egy elképzelésnek.",
-    "en": "To create something of lasting value; to give an idea its form."
+    "hu": "Olyat készíteni, ami az övé, és évek múlva is vállalja.",
+    "en": "To make something of its own that it will still stand by years later."
    },
    "fear": {
-    "hu": "A középszerűségtől: hogy az ötlet vagy a kivitel átlagos.",
-    "en": "Mediocrity, in the idea or in the execution."
+    "hu": "Hogy rutinból dolgozik, és nem látszik rajta a keze.",
+    "en": "Working on autopilot, with no trace of its hand."
    },
    "voice": {
     "hu": "Ötletgazdagon, inspirálóan, a folyamatot is megmutatva. Az eszközökről, az anyagokról és a döntésekről beszél.",

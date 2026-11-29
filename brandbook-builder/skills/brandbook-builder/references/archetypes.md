@@ -42,7 +42,7 @@ It starts with "Archetype lens (v…)" or "Archetípus-lencse (v…)"; accept an
 
 - **Log it** verbatim under "Discover inputs" in the brand log, marked as input: who filled it in (name and role), when, and for which brand.
 - **Summarise it in one sentence** ("the client sees the brand as Everyman with Caregiver") and move on. Don't argue with it yet.
-- **Read the test result line and the scores,** not only the result. A close, tied, flat or weak result means the respondent hasn't separated the archetypes yet. "Test: skipped" means they picked on the map.
+- **Read the test result line and the scores,** not only the result. A result chosen in the final round, tied or weak means the respondent hasn't fully separated the archetypes yet. The scale is 1–4; a block from the earlier 1–5 test can also say close or flat, with the same meaning. "Test: skipped" means they picked on the map.
 - **A steer-clear line marked "Strong in the test" ("A tesztben erős")** is a question: either a slide that has already started, or a real trait.
 - **The request at the end** is written for a general chat. Here it waits: voice rules, the tension and the visual don'ts (items 1–3) become material for Define; what the description can't tell (item 4) becomes questions for the Discover gate. Older blocks have no request.
 - **Its tension is not the core tension.** The block's tension is between primary and secondary; compare it with the core tension in Define instead of adopting it.
@@ -76,10 +76,10 @@ Log template (Define sheet, under the core tension; only when the lens is used):
 
 ## Rules
 
-- A check, never a replacement for the Define. The words come first.
+- A check, never a replacement for the Define. The words come first. The tool is a working tool, not a scientifically validated measure; don't present it as one.
 - One primary, at most one secondary, one to three to steer clear of.
 - Internal only: archetype names don't appear in the brand's public copy ("we are a Caregiver brand").
-- No real logos in anything that may be published (trademark). Name brands in text only; own illustrations are fine. The example brands are interpretations often cited in the literature, not the brands' own claims.
+- No real logos in anything that may be published (trademark). Name brands in text only; own illustrations are fine. The example brands are our own readings; the brands were not involved and don't endorse the tool.
 - NeedScope (Kantar) is a different, proprietary model. If the user asks, name it as another lens; don't reproduce its framework, labels or maps.
-- The descriptions in `archetypes.json` are original text. Cite Mark and Pearson by name and title only; don't quote the book.
+- The descriptions in `archetypes.json` are written in our own words, based on the model; the authors and the publisher were not involved. Cite Mark and Pearson by name and title only; don't quote the book.
 - Level 1: characters, outcomes, one example at a time. Level 3: archetype names and drives freely.
