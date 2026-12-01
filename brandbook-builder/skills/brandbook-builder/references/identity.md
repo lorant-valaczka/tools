@@ -20,14 +20,16 @@ Every area below follows the same pattern: **what to decide**, **principles** th
 - 2–3 directions (2 at essential scope). Each is argued from the Define sheet: which attribute or which side of the core tension it pushes.
 - Each direction is a quick sketch, a style tile rather than a system: a mark sketch or wordmark idea, a type pairing, a palette with roles, one layout principle, and an imagery sample if imagery matters.
 - Show every direction on the **same fixed test set** with the same content (see `applications.md`), so the comparison is like for like and nobody chooses a direction because it got the nicest example.
+- **The user's own direction may join the test set even if it conflicts with the Define.** Name the conflict as a risk on the direction's page and as an open item in the log. The Define is rewritten only after that direction is chosen, as a dated decision.
 - Cheapest medium: HTML pages or rough boards. No production files yet.
 - **Gate:** one direction chosen, plus an explicit list of what carries over from the others.
+- **If the user calls the chosen direction a draft and goes through it element by element** (mark, then type, then colour), that is Build out at their pace. Mark the carry-over list and the style tile "draft", open the chapters one at a time in the order of work, and close each with its checklist. What hasn't been opened stays a draft and is not a foundation.
 
 ## Build out: order of work
 
 Mark → typography → colour → grid → imagery → patterns → motion. Each derives from what came before; doing them out of order produces rules that contradict each other. Chapters can run as parallel workstreams once their foundations are closed; which can start when, and how they stay out of each other's way: `decision-log.md`.
 
-For each chapter: rule (one sentence) → specimen → values (written into the tokens) → do / don't → the reason. Usually 2–4 rounds per chapter. Close each one with the chapter checklist in `checklists.md`.
+For each chapter: when it applies (if not always) → rule (one sentence) → specimen → values (written into the tokens) → do / don't → the reason. Usually 2–4 rounds per chapter. Close each one with the chapter checklist in `checklists.md`.
 
 ## Mark
 
@@ -51,6 +53,7 @@ Check where it must appear: an app icon, favicon or avatar needs a compact form.
 
 **Principles:**
 - Judge it in context and at small size. A mark that only works at 400 px fails. To check, render it in an HTML page (or the design tool) at 16, 32 and 48 px and at the intended print minimum, on light and dark backgrounds, and look at the result before writing any size rule. Geometry alone (stroke width ÷ size) is a first estimate, not the check.
+- **Tuning page** (a playground), when the user and Claude each have a form, or when taste decides between close values: both forms side by side at the same size, large and at 16, 32 and 48 px, with controls for the few parameters that matter (stroke, angle, gap, corner). The user's form stays untouched as the reference. The values they settle on go into the log; the page itself decides nothing.
 - **Small-size cut:** a separate simplified version with a size threshold, used below the size where detail breaks down.
 - **Usage rules:** clear space as a share of the mark (for example its cap height), minimum size in px and mm, colour versions (full colour, one colour, reversed), a misuse list (stretching, rotation, recolouring outside the palette, insufficient contrast, drop shadows, outlines, gradients, crowding the clear space), shown with the real artwork, and allowed motion.
 - **A wordmark is drawn, not typed.** Start from a typeface, convert to outlines, then adjust spacing, joins and details so it no longer depends on a font file. Make two masters if needed (display and small). Never retype it. If a typed placeholder is kept in a design file for alignment, hide it.
@@ -125,9 +128,11 @@ Check where it must appear: an app icon, favicon or avatar needs a compact form.
 - **Photography:** subject, light, colour treatment, cropping, people or no people, own photos or stock; with do / don't examples.
 - **Illustration:** style, line weight, colour use, level of detail.
 - **Icons:** grid (for example 24 px), stroke weight, corners and caps, filled or outline; consistent with the mark's geometry.
+- **Blind check for icons and pattern elements:** show each one without its name, in random order, large and at the size of use, to someone who hasn't seen them: a person, or a fresh subagent that gets only the images and the brand's field. Ask what it is. Redraw or drop what gets misread, unless it only has to work as a form. It's a hint, not a measurement: two runs on the same drawing can differ.
 - **Data visualisation:** colour order, neutral defaults, the rule for highlighting.
 - In digital brands, imagery rules are often interaction rules (what happens on hover or when opened). They can live in the Motion chapter instead.
 - **Rights:** a licence or proof of ownership for every image used in the book and the templates.
+- **People and places:** a recognisable face, home or workplace needs that person's consent for this use. Record each consent once, with its scope, so nobody asks again. Remove location and other metadata (EXIF, XMP, IPTC) from every photo before it goes into the book or online; the original stays in `sources/`.
 
 ## Patterns and graphic elements (optional)
 

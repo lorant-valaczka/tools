@@ -4,7 +4,7 @@ Skills for Claude by Lóránt: design processes and rules from practice, package
 
 ## Tools
 
-### Brandbook Builder · v1.5.0
+### Brandbook Builder · v1.6.0
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="brandbook-builder/cover-paper.png">
@@ -17,7 +17,7 @@ Starts by asking what you already have, then builds the brand from scratch, comp
 
 Works in the Claude app and Claude Code · Licence: CC BY-NC 4.0
 
-[Download .skill](../../releases/download/brandbook-builder-v1.5.0/brandbook-builder.skill) · [Download plugin .zip](../../releases/download/brandbook-builder-v1.5.0/brandbook-builder.zip) · [Read more](brandbook-builder/README.md)
+[Download .skill](../../releases/download/brandbook-builder-v1.6.0/brandbook-builder.skill) · [Download plugin .zip](../../releases/download/brandbook-builder-v1.6.0/brandbook-builder.zip) · [Read more](brandbook-builder/README.md)
 
 ## Install
 

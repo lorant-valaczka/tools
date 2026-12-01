@@ -2,7 +2,7 @@
 
 ## Audit (phase 7)
 
-Read the whole system end to end, as a newcomer would. List every finding as a numbered decision point with options, the recommended one first. Look for:
+Read the whole system end to end, as a newcomer would. List every finding, and number the ones that need a decision, with options, the recommended one first. Look for:
 - errors and stale values (old colour codes, sizes, angles, titles, statuses);
 - contradictions between chapters, or between the book and the tokens;
 - rules without a specimen, and specimens that break their own rule;
@@ -11,17 +11,19 @@ Read the whole system end to end, as a newcomer would. List every finding as a n
 - identity texts that differ between surfaces;
 - parked items whose blockers are gone.
 
+**Sort before you ask.** Proposals and open items pile up in a long project. Put every finding, and every item still marked as a proposal, into one of three groups: can be closed, a real question, waiting for a fact. Show the first group as one list with one question ("close all of these?"); nothing closes without that yes. Send the real questions as decision points, about five per message. For the third group, name who it waits for.
+
 The user answers point by point ("1B, 2A, 3 keep as is"). Apply the answers, log them, then re-run the chapter checklist on the affected chapters.
 
 ## Closing a chapter
 
-- [ ] No "round", "proposal" or "draft" text on the closed page.
+- [ ] No "round", "proposal" or "draft" text on the closed page. Anything still open has the "not final" label and a row in the log's open questions.
 - [ ] No old values: after every changed decision, search all files for the previous value.
-- [ ] The decision is in the log and in the Record.
+- [ ] The decision is in the log; the page holds only the rule, the specimen, the values and a short reason.
 - [ ] Parallel work: the workstream file is current, its row in the hub updated, and no cross-stream proposal touching this chapter is still open.
 - [ ] HTML pages: the mobile view (about 390 px) is clean, with no horizontal overflow.
 - [ ] The contrast matrix is current (recomputed after any base colour change).
-- [ ] Nothing from "What the book leaves out" (`brandbook.md`) has crept in: repeated brand labels, decorative icons, status banners, filler, invented content.
+- [ ] Nothing from "What the book leaves out" (`brandbook.md`) has crept in: the story of the decisions, repeated information, repeated brand labels, decorative icons, status banners, filler, invented content.
 - [ ] Tokens regenerated; design-tool variables (if any) match them.
 - [ ] Brand values are kept separate from any design system's semantic tokens.
 - [ ] Identity texts are identical on every surface.
@@ -33,13 +35,17 @@ The user answers point by point ("1B, 2A, 3 keep as is"). Apply the answers, log
 - [ ] Brandbook complete for the agreed scope, with version number and date.
 - [ ] Token files exported (JSON and CSS).
 - [ ] Logo files: every version, SVG and PNG, small-size cut, favicon, app icon, avatar.
-- [ ] Templates for the agreed surfaces.
+- [ ] Templates for the agreed surfaces, each tried with the shortest and the longest real content.
 - [ ] Every download tested: valid file, honest colour mode (no RGB labelled CMYK, CMYK only from a real colour-managed export), transparency kept where the format allows, originals distinct from previews, file names in the agreed pattern.
 - [ ] The HTML book works standalone, every visible control works, and keyboard, focus, reduced motion and both colour modes are checked.
 - [ ] Original source files unchanged; exports in their own folder.
 - [ ] Licences listed: fonts per surface, images, icons.
+- [ ] Decision summary written from the log, without quotes, sources or client details.
 - [ ] Decision log up to date; parked list reviewed; every workstream closed or explicitly handed over; no open cross-stream proposals.
 - [ ] Open questions handed to the owner, each with a suggested next step.
+- [ ] Open questions page removed; every item decided or moved to the log for the next version.
+- [ ] The Mini Brandbook opens on its own (link, file or frame), has no trade terms, and agrees with the book (values, files, texts).
+- [ ] Contact block filled in; partner use decided; retired elements listed.
 - [ ] Readers at level 1 or 2: who-gets-which-file table, ready-to-forward supplier messages and glossary included; every term in the book is either plain or in the glossary.
 
 ## Pitfalls that became rules
@@ -59,6 +65,7 @@ The user answers point by point ("1B, 2A, 3 keep as is"). Apply the answers, log
 | A person's title differed between surfaces | Identity texts live in one place |
 | A typeface had to be swapped late because of missing diacritics | Proof in every target language before choosing |
 | The brandbook structure was decided at the end, causing a large reshuffle | Decide format and structure at intake |
+| The book filled up with sources, quotes, rejected options and measurements, and readers had to dig for the rule | Decisions are gathered in the log; the book holds rules, open items are labelled, and every release starts with a cut |
 | Directions were built twice: in a design tool, then again in HTML | Sketch first; production tools only after the choice |
 | Decision points were sent in a bundle | One question, 2–3 numbered options, recommended first |
 | One message carried seven decisions, four strategy questions and several requests, over 1,000 words | About five decision points per message; the user's part first; drafts and analysis in the log, summarised in the message |

@@ -11,7 +11,7 @@ Read this when part or all of the brand already exists. The common thread: audit
 
 ## Path C: document as-is
 
-- **Audit first.** Collect every live surface. Sample the values actually in use (colours, fonts, sizes); they often differ from the "official" ones. List every contradiction as a numbered decision point.
+- **Audit first.** Collect every live surface. Sample the values actually in use (colours, fonts, sizes); they often differ from the "official" ones. List every contradiction in the log. Raise the ones that need a decision as numbered decision points, about five per message, and put the clear ones into one list to close.
 - **Define is extracted, not invented.** Write the positioning, attributes and voice from the existing material, then have the user confirm or correct them.
 - **Codify what works, flag what doesn't.** Recommend a fix for each problem, but don't redesign under the label of documentation. If the problems are big enough to need a redesign, say so and offer the refresh route.
 - **Output:** the brandbook and tokens reflecting the confirmed decisions.

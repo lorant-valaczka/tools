@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- The Mini Brandbook: one scrolling page that can be sent alone, so everything it needs is in this file (images as SVG or base64, downloads as links to the final files).
+     Paste the same brand values as in brandbook.html. Replace every {{...}}; delete the sections that have no content. No tokens, scales, measurements or trade terms. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{Brand}}: Mini Brandbook</title>
+<style id="brand-values">
+:root{--text:#1a1a1a;--text-2:#555;--line:#dedede;--bg:#fff;--panel:#f6f6f6;--focus:#2563b0;--display:Georgia,"Times New Roman",serif;--display-weight:600;--body:system-ui,-apple-system,"Segoe UI",sans-serif;--strong:700}
+</style>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:400 18px/26px var(--body)}
+main{margin:0 auto;max-width:880px;padding:0 24px 96px}h1{font:var(--display-weight) 60px/1.03 var(--display);letter-spacing:-.025em;margin:0;padding:96px 0 16px;overflow-wrap:anywhere}h2{font:var(--display-weight) 28px/1.15 var(--display);margin:0 0 16px}
+.meta{color:var(--text-2);font-size:14px;line-height:21px;margin:0 0 48px}section{padding:40px 0;border-top:1px solid var(--line)}p{margin:0 0 12px;max-width:640px}a{color:inherit}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-bottom:16px}.panel{background:var(--panel);padding:40px 24px}.panel img,.panel svg{max-width:100%;height:auto;display:block}
+.sw{border:0;padding:48px 20px 16px;font:inherit;text-align:left;cursor:pointer;min-height:132px}.sw span{display:block}
+.aa{display:block;font-size:120px;line-height:120px;overflow:hidden}.face svg{height:120px;display:block}.do{border-top:3px solid #2e7d32;padding-top:12px}.dont{border-top:3px solid #b3261e;padding-top:12px}.do:before{content:"✓";font-weight:700}.dont:before{content:"✕";font-weight:700}
+.nf{border:1px solid currentColor;border-radius:3px;padding:0 6px;font-size:12px;line-height:18px;white-space:nowrap}.btn{display:inline-block;border:1px solid currentColor;padding:8px 24px;text-decoration:none}
+#left{position:fixed;inset:auto 0 0 0;background:#7a1f1f;color:#fff;padding:8px 24px;font-size:14px;line-height:21px}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(max-width:600px){h1{font-size:36px;padding-top:64px}main{padding:0 20px 64px}}
+@media print{#left{display:none}.sw{print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>{{Brand}}</h1><p class="meta">{{version}} · {{date}}</p>
+<section><h2>{{The brand in one sentence}}</h2><p>{{Sentence}}</p></section>
+<section><h2>{{Logo}}</h2><div class="g"><div class="panel">{{The logo, as SVG}}</div><div><p>{{Which one, when}}</p><p><a class="btn" href="{{file}}">{{Download}}</a></p></div></div></section>
+<section><h2>{{Colours}}</h2><div class="g" id="colours"></div><p>{{Click a colour to copy its code; paste it into Canva}}</p></section>
+<section><h2>{{Typefaces}}</h2><div class="g" id="faces"></div></section>
+<section><h2>{{How we talk}}</h2><div class="g"><div class="do"><p>{{Like this}}</p></div><div class="dont"><p>{{Not like this}}</p></div></div></section>
+<section><h2>{{Pictures}}</h2><div class="g"><div class="do"><p>{{Choose}}</p></div><div class="dont"><p>{{Avoid}}</p></div></div></section>
+<section><h2>{{In use}}</h2><div class="g"><div class="panel">{{Application}}</div><div class="panel">{{Application}}</div></div></section>
+<section><h2>{{Common mistakes}}</h2><div class="g"><div class="dont"><p>{{Mistake, shown}}</p></div></div></section>
+<section><h2>{{Who gets which file}}</h2><p>{{Printer, social media, web developer}}</p><p>{{Who to ask}}</p></section>
+</main>
+<script type="application/json" id="mini">
+{
+  "ui": { "copied": "Copied", "copyFailed": "Couldn't copy", "instead": "If you don't have it" },
+  "colours": [ { "name": "{{Colour}}", "use": "{{what it is for}}", "hex": "#686868" } ],
+  "faces": [ { "name": "{{Face}}", "use": "{{what it is for}}", "css": "var(--display)", "weight": 600, "aa": "", "instead": "{{substitute in Canva or Word}}" } ]
+}
+</script>
+<script>
+(function(){
+'use strict';
+var M=JSON.parse(document.getElementById('mini').textContent),U=M.ui;
+function el(t,a,k){var e=document.createElement(t);Object.keys(a||{}).forEach(function(n){if(n==='text')e.textContent=a[n];else if(n==='html')e.innerHTML=a[n];else e.setAttribute(n,a[n])});(k||[]).forEach(function(c){e.appendChild(c)});return e}
+function ink(h){var c=[1,3,5].map(function(i){var v=parseInt(h.substr(i,2),16)/255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)}),l=.2126*c[0]+.7152*c[1]+.0722*c[2];return 1.05/(l+.05)>=(l+.05)/.05?'#fff':'#000'}
+function copy(v,done){function fb(){var t=el('textarea');t.value=v;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();var r=false;try{r=document.execCommand('copy')}catch(e){}t.remove();done(r)}if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(v).then(function(){done(true)},fb);else fb()}
+var cs=document.getElementById('colours'),fs=document.getElementById('faces');
+if(cs)M.colours.forEach(function(c){var v=el('span',{text:c.hex.toUpperCase(),'aria-live':'polite'}),b=el('button',{type:'button','class':'sw',style:'background:'+c.hex+';color:'+ink(c.hex)},[el('span',{text:c.name+' · '+c.use}),v]);b.onclick=function(){copy(c.hex.toUpperCase(),function(r){v.textContent=r?U.copied:U.copyFailed;setTimeout(function(){v.textContent=c.hex.toUpperCase()},1200)})};cs.appendChild(b)});
+if(fs)M.faces.forEach(function(f){var d=el('div',{'class':'face'});d.appendChild(f.aa?el('div',{html:f.aa}).firstElementChild:el('span',{'class':'aa',text:'Aa',style:'font-family:'+f.css+';font-weight:'+f.weight}));d.appendChild(el('p',{text:f.name+': '+f.use}));if(f.instead)d.appendChild(el('p',{text:U.instead+': '+f.instead}));fs.appendChild(d)});
+var left=((document.title+document.querySelector('main').textContent).match(/\{\{/g)||[]).length;if(left)document.body.appendChild(el('div',{id:'left',role:'status',text:left+' placeholders left'}));
+})();
+</script>
+</body>
+</html>

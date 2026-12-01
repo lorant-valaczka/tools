@@ -44,16 +44,17 @@ Before every push: no test runs, workspaces or private material in the folder.
 ## Releasing a version
 
 1. Update the version in `<tool>/.claude-plugin/plugin.json`.
-2. Update `<tool>/tool.json`: `version`, `release_tag` (`<tool>-v<version>`) and `updated`.
-3. Add the changes to `<tool>/CHANGELOG.md`, and update the version and links in the card in `README.md`.
-4. Build and check:
+2. Update the `Version x.y.z.` line at the top of every `SKILL.md` in the tool; `package.py` fails if it is missing or differs.
+3. Update `<tool>/tool.json`: `version`, `release_tag` (`<tool>-v<version>`) and `updated`.
+4. Add the changes to `<tool>/CHANGELOG.md`, and update the version and links in the card in `README.md`.
+5. Build and check:
    ```bash
    python scripts/package.py <tool>
    ```
    ```bash
    claude plugin validate .
    ```
-5. Commit, then create a GitHub release with the tag `<tool>-v<version>` and attach `dist/<tool>.skill` and `dist/<tool>.zip`.
+6. Commit, then create a GitHub release with the tag `<tool>-v<version>` and attach `dist/<tool>.skill` and `dist/<tool>.zip`.
 
 Download links on the website follow one pattern, built from `tool.json`:
 
