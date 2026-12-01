@@ -27,7 +27,6 @@ Notes for adding tools and publishing releases.
 
 ## Still open
 
-- [ ] Brandbook Builder 1.6.0: on release day, set `updated` in `brandbook-builder/tool.json` (still 2026-11-20, the 1.5.0 date), then delete this line.
 - [ ] Add `<tool>/.claude-plugin/icon.png` for each tool: a square PNG, 512–2048 px, under 2 MB (SVG and WebP aren't accepted). `claude plugin validate` warns without it, and the plugin directory uses it as the listing icon.
 
 Before every push: no test runs, workspaces or private material in the folder.
