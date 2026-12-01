@@ -35,6 +35,16 @@ claude plugin install brandbook-builder@tools-by-valaczka
 
 Inside a session, the same works as `/plugin marketplace add lorant-valaczka/tools` and `/plugin install brandbook-builder@tools-by-valaczka`. You can also copy a tool's `skills/<name>` folder into `~/.claude/skills/`.
 
+**To update** a tool installed as a plugin, refresh the marketplace first, then the tool, and start a new session:
+
+```bash
+claude plugin marketplace update tools-by-valaczka
+```
+
+```bash
+claude plugin update brandbook-builder@tools-by-valaczka
+```
+
 ## Licences
 
 Each tool has its own licence, in its folder. Read it before you reuse or share a tool.
